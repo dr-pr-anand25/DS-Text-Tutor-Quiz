@@ -22,10 +22,10 @@
         },
         {
           "name": "Evolution of Data Science",
-          "summary": "Evolved from traditional statistics (1960s) and BI data warehousing (1990s) to Big Data analytics (2000s) and modern AI/ML.",
+          "summary": "Evolved from traditional statistics (1960s) and Business Intelligence (BI) data warehousing (1990s) to Big Data analytics (2000s) and modern Artificial Intelligence (AI)/ML.",
           "key_points": [
             "1960s-80s: Classical statistical inference",
-            "1990s-2000s: SQL, OLAP, and Business Intelligence",
+            "1990s-2000s: SQL, Online Analytical Processing (OLAP), and Business Intelligence",
             "2010s-Present: Cloud Big Data, Deep Learning, and LLMs"
           ],
           "example_text": "Moving from monthly Excel sales sheets to real-time recommendation engines.",
@@ -36,7 +36,7 @@
           "name": "Data Science Life Cycle",
           "summary": "An iterative end-to-end workflow guiding raw data from problem definition to deployed predictive models.",
           "key_points": [
-            "Follows CRISP-DM: Business -> Data -> Prep -> Model -> Eval -> Deploy",
+            "Follows Cross-Industry Standard Process for Data Mining (CRISP-DM): Business -> Data -> Prep -> Model -> Eval -> Deploy",
             "Iterative loops return to cleaning if accuracy is low",
             "Data preparation consumes ~60-80% of project time"
           ],
@@ -58,13 +58,13 @@
         },
         {
           "name": "Stages in a Data Science Project",
-          "summary": "Concrete execution milestones: 1. Problem Framing, 2. Ingestion, 3. Wrangling, 4. EDA, 5. Modeling, 6. Evaluation, 7. Deployment & Monitoring.",
+          "summary": "Concrete execution milestones: 1. Problem Framing, 2. Ingestion, 3. Wrangling, 4. Exploratory Data Analysis (EDA), 5. Modeling, 6. Evaluation, 7. Deployment & Monitoring.",
           "key_points": [
             "Each stage has clear deliverables and validation gates",
             "Model drift monitoring prevents post-launch decay",
             "Version control tracks code, data, and model artifacts"
           ],
-          "example_text": "Hospital readmission project: extract EHR records -> impute missing vitals -> train XGBoost -> deploy alert API.",
+          "example_text": "Hospital readmission project: extract EHR records -> impute missing vitals -> train XGBoost -> deploy alert Application Programming Interface (API).",
           "code_example": "",
           "code_lines": []
         },
@@ -85,7 +85,7 @@
           "summary": "Protects sensitive datasets against breaches, unauthorized access, re-identification attacks, and model poisoning.",
           "key_points": [
             "Encrypt data at rest (AES-256) and in transit (TLS)",
-            "Apply Role-Based Access Control (RBAC) and PII masking",
+            "Apply Role-Based Access Control (RBAC) and Personally Identifiable Information (PII) masking",
             "Prevent adversarial attacks and training data leakage"
           ],
           "example_text": "email = \"ravi@anurag.edu.in\"\nprint(email[0] + \"***@\" + email.split(\"@\")[1])",
@@ -251,7 +251,7 @@
             "Log metadata, timestamps, and data lineage at capture",
             "Filter corrupted records early in the ingestion pipeline"
           ],
-          "example_text": "Collecting weather API JSON feeds and validating temperature bounds before saving to CSV.",
+          "example_text": "Collecting weather Application Programming Interface (API) JSON feeds and validating temperature bounds before saving to CSV.",
           "code_example": "",
           "code_lines": []
         },
@@ -273,7 +273,7 @@
           "key_points": [
             "Impute missing numbers with mean/median; categories with mode",
             "Use drop_duplicates() to remove repeated records",
-            "Detect outliers via IQR (Q1-1.5*IQR to Q3+1.5*IQR)"
+            "Detect outliers via Interquartile Range (IQR) (Q1-1.5*IQR to Q3+1.5*IQR)"
           ],
           "example_text": "import pandas as pd\ns = pd.Series([50, 55, None, 60])\nprint(s.fillna(s.median()).tolist())",
           "code_example": "",
@@ -293,10 +293,10 @@
         },
         {
           "name": "Data Reduction",
-          "summary": "Shrinks dataset volume while preserving analytical integrity using feature selection, PCA, or sampling.",
+          "summary": "Shrinks dataset volume while preserving analytical integrity using feature selection, Principal Component Analysis (PCA), or sampling.",
           "key_points": [
             "Removes redundant/multicollinear features",
-            "PCA projects high-dimensional data onto top principal components",
+            "Principal Component Analysis (PCA) projects high-dimensional data onto top principal components",
             "Stratified sampling preserves class proportions"
           ],
           "example_text": "Reducing 100 correlated sensor columns into 8 principal components explaining 95% variance.",
@@ -319,7 +319,7 @@
           "name": "Data Storage and management",
           "summary": "Organizes structured and unstructured data across relational DBs, data warehouses, and data lakes with ACID/governance controls.",
           "key_points": [
-            "OLTP databases handle daily transactions; Warehouses handle OLAP analytics",
+            "Online Transaction Processing (OLTP) databases handle daily transactions; Warehouses handle Online Analytical Processing (OLAP) analytics",
             "Parquet/CSV formats store tabular datasets efficiently",
             "Backup, indexing, and partitioning speed up queries"
           ],
@@ -329,7 +329,7 @@
         },
         {
           "name": "Ethical considerations in data collection",
-          "summary": "Ensures informed consent, fairness, transparency, and compliance with privacy regulations (GDPR, India DPDP Act).",
+          "summary": "Ensures informed consent, fairness, transparency, and compliance with privacy regulations (General Data Protection Regulation (GDPR), India Digital Personal Data Protection (DPDP) Act).",
           "key_points": [
             "Obtain explicit user consent before collecting personal data",
             "Audit training datasets for demographic or sampling bias",
@@ -699,7 +699,7 @@
             "Uses validation data rather than training score alone",
             "Follows: candidate models -> validation -> metric comparison"
           ],
-          "example_text": "Choosing between Linear Regression, Random Forest, and XGBoost on validation RMSE.",
+          "example_text": "Choosing between Linear Regression, Random Forest, and XGBoost on validation Root Mean Squared Error (RMSE).",
           "code_example": "",
           "code_lines": []
         },
@@ -716,14 +716,14 @@
           "code_lines": []
         },
         {
-          "name": "Information Criteria (AIC, BIC, MDL)",
-          "summary": "Penalized likelihood metrics (AIC, BIC, Minimum Description Length) balance model fit against parameter complexity.",
+          "name": "Information Criteria (Akaike Information Criterion (AIC), Bayesian Information Criterion (BIC), Minimum Description Length (MDL))",
+          "summary": "Penalized likelihood metrics (Akaike Information Criterion (AIC), Bayesian Information Criterion (BIC), Minimum Description Length) balance model fit against parameter complexity.",
           "key_points": [
-            "Lower AIC/BIC/MDL indicates a simpler, better-fitting model",
-            "BIC penalizes extra parameters more strongly than AIC",
-            "MDL minimizes total bits needed to encode model + residuals"
+            "Lower Akaike Information Criterion (AIC)/Bayesian Information Criterion (BIC)/Minimum Description Length (MDL) indicates a simpler, better-fitting model",
+            "Bayesian Information Criterion (BIC) penalizes extra parameters more strongly than Akaike Information Criterion (AIC)",
+            "Minimum Description Length (MDL) minimizes total bits needed to encode model + residuals"
           ],
-          "example_text": "import numpy as np\naic = 100 * np.log(25.0/100) + 2*3\nprint(\"AIC:\", round(aic, 2))",
+          "example_text": "import numpy as np\naic = 100 * np.log(25.0/100) + 2*3\nprint(\"Akaike Information Criterion (AIC):\", round(aic, 2))",
           "code_example": "",
           "code_lines": []
         },
@@ -740,26 +740,26 @@
           "code_lines": []
         },
         {
-          "name": "Classification Metrics (Accuracy, Precision, Recall, F1, AUC)",
-          "summary": "Accuracy = overall correctness; Precision = TP/(TP+FP); Recall = TP/(TP+FN); F1 = harmonic mean; AUC = ROC curve area.",
+          "name": "Classification Metrics (Accuracy, Precision, Recall, F1, Area Under the ROC Curve (AUC))",
+          "summary": "Accuracy = overall correctness; Precision = TP/(TP+FP); Recall = TP/(TP+FN); F1 = harmonic mean; Area Under the ROC Curve (AUC) = ROC curve area.",
           "key_points": [
             "Use Precision when false alarms are costly (spam)",
             "Use Recall when missing positives is dangerous (cancer screening)",
-            "F1 and ROC-AUC handle imbalanced classes reliably"
+            "F1 and ROC-Area Under the ROC Curve (AUC) handle imbalanced classes reliably"
           ],
           "example_text": "tp, fp, fn = 40, 10, 5\np = tp/(tp+fp); r = tp/(tp+fn)\nprint(\"F1:\", round(2*p*r/(p+r), 3))",
           "code_example": "",
           "code_lines": []
         },
         {
-          "name": "Regression Metrics (MSE, RMSE, R-Squared)",
-          "summary": "MSE averages squared errors; RMSE takes square root in target units; R-Squared measures variance explained (0 to 1).",
+          "name": "Regression Metrics (Mean Squared Error (MSE), Root Mean Squared Error (RMSE), R-Squared)",
+          "summary": "Mean Squared Error (MSE) averages squared errors; Root Mean Squared Error (RMSE) takes square root in target units; R-Squared measures variance explained (0 to 1).",
           "key_points": [
-            "MSE penalizes large outliers quadratically",
-            "RMSE shares exact units with predicted target (e.g., INR/kg)",
+            "Mean Squared Error (MSE) penalizes large outliers quadratically",
+            "Root Mean Squared Error (RMSE) shares exact units with predicted target (e.g., INR/kg)",
             "R2 = 1 - (SS_res / SS_tot); closer to 1.0 is better"
           ],
-          "example_text": "import numpy as np\ny, pred = np.array([10,20]), np.array([12,18])\nprint(\"RMSE:\", np.sqrt(np.mean((y-pred)**2)))",
+          "example_text": "import numpy as np\ny, pred = np.array([10,20]), np.array([12,18])\nprint(\"Root Mean Squared Error (RMSE):\", np.sqrt(np.mean((y-pred)**2)))",
           "code_example": "",
           "code_lines": []
         }
@@ -931,7 +931,7 @@
           "name": "Heat Map, Box and Whisker Plot, Density Plot & Tree Map",
           "summary": "Specialized statistical and hierarchical visuals for matrices, distributions, and nested proportions.",
           "key_points": [
-            "Box & Whisker displays median, IQR box, and outlier dots",
+            "Box & Whisker displays median, Interquartile Range (IQR) box, and outlier dots",
             "Heat Map encodes 2D correlation/pivot values via color",
             "Density Plot (KDE) smooths distributions; Tree Map nests rectangles"
           ],
@@ -1577,13 +1577,13 @@
     },
     "Lab-Week 5": {
       "kind": "Lab",
-      "title": "Lab-Week 5: Data Cleaning, Duplicates & IQR Outliers",
+      "title": "Lab-Week 5: Data Cleaning, Duplicates & Interquartile Range (IQR) Outliers",
       "topics": [
         {
-          "name": "Data Cleaning, Duplicates & IQR Outliers",
-          "summary": "Filters extreme outliers outside [Q1 - 1.5*IQR, Q3 + 1.5*IQR].",
+          "name": "Data Cleaning, Duplicates & Interquartile Range (IQR) Outliers",
+          "summary": "Filters extreme outliers outside [Q1 - 1.5*Interquartile Range (IQR), Q3 + 1.5*IQR].",
           "key_points": [
-            "Data Cleaning, Duplicates & IQR Outliers",
+            "Data Cleaning, Duplicates & Interquartile Range (IQR) Outliers",
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
@@ -2431,13 +2431,13 @@
     },
     "Lab-Week 12": {
       "kind": "Lab",
-      "title": "Lab-Week 12: Distributions, KDE Density, Scatter & Histograms",
+      "title": "Lab-Week 12: Distributions, Kernel Density Estimation (KDE) Density, Scatter & Histograms",
       "topics": [
         {
-          "name": "Distributions, KDE Density, Scatter & Histograms",
-          "summary": "Generates a normal distribution for histogram and KDE density plots.",
+          "name": "Distributions, Kernel Density Estimation (KDE) Density, Scatter & Histograms",
+          "summary": "Generates a normal distribution for histogram and Kernel Density Estimation (KDE) density plots.",
           "key_points": [
-            "Distributions, KDE Density, Scatter & Histograms",
+            "Distributions, Kernel Density Estimation (KDE) Density, Scatter & Histograms",
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
@@ -2553,13 +2553,13 @@
     },
     "Lab-Week 13": {
       "kind": "Lab",
-      "title": "Lab-Week 13: Case Study: OLS Regression on Iris Dataset",
+      "title": "Lab-Week 13: Case Study: Ordinary Least Squares (OLS) Regression on Iris Dataset",
       "topics": [
         {
-          "name": "Case Study: OLS Regression on Iris Dataset",
+          "name": "Case Study: Ordinary Least Squares (OLS) Regression on Iris Dataset",
           "summary": "Fits an Ordinary Least Squares (OLS) regression model on Iris.",
           "key_points": [
-            "Case Study: OLS Regression on Iris Dataset",
+            "Case Study: Ordinary Least Squares (OLS) Regression on Iris Dataset",
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
