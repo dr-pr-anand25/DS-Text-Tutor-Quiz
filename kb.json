@@ -5,34 +5,98 @@
       "title": "Unit I: Intro to Data Science & Lifecycle",
       "topics": [
         {
-          "name": "Data Science vs BI & AI",
-          "summary": "Data Science blends stats, code, and domain expertise for predictions. BI summarizes historical data; AI builds autonomous systems.",
+          "name": "Introduction to Data Science",
+          "summary": "Data Science extracts actionable patterns from raw data by combining statistics, programming, and domain expertise.",
           "key_points": [
-            "Predictive modeling & experimentation",
-            "BI focuses on descriptive dashboards",
-            "AI automates decisions"
+            "Combines math/statistics, coding, and business context",
+            "Handles structured, semi-structured, and unstructured data",
+            "Moves beyond past reporting to predictive decisions"
           ],
-          "code_example": "import pandas as pd\ndf=pd.DataFrame({\"s\":[10,20,30]})\nprint(df[\"s\"].mean())"
+          "example_text": "Predicting student dropout risk using attendance and exam logs.",
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"att\":[92,65],\"score\":[88,45]})\nprint(df.mean())",
+          "code_lines": [
+            "import pandas as pd -> Loads Pandas for tabular data analysis.",
+            "df = pd.DataFrame(...) -> Creates a table of attendance and scores.",
+            "print(df.mean()) -> Computes average attendance and score."
+          ]
         },
         {
-          "name": "Data Science Lifecycle & CRISP-DM",
-          "summary": "Covers Business Understanding, Data Understanding, Preparation, Modeling, Evaluation, and Deployment.",
+          "name": "Evolution of Data Science",
+          "summary": "Evolved from traditional statistics (1960s) and BI data warehousing (1990s) to Big Data analytics (2000s) and modern AI/ML.",
           "key_points": [
-            "CRISP-DM has 6 iterative phases",
-            "Data prep takes ~60-80% of effort",
-            "Deployment serves models in production"
+            "1960s-80s: Classical statistical inference",
+            "1990s-2000s: SQL, OLAP, and Business Intelligence",
+            "2010s-Present: Cloud Big Data, Deep Learning, and LLMs"
           ],
-          "code_example": "steps = [\n  \"Business Understanding\",\n  \"Data Understanding\",\n  \"Data Preparation\",\n  \"Modeling\",\n  \"Evaluation\",\n  \"Deployment\"\n]\nprint(\"->\".join(steps))"
+          "example_text": "Moving from monthly Excel sales sheets to real-time recommendation engines.",
+          "code_example": "",
+          "code_lines": []
         },
         {
-          "name": "Types of Data & Datafication",
-          "summary": "Structured (tables), Semi-structured (JSON/XML), and Unstructured (text/images). Datafication turns actions into data.",
+          "name": "Data Science Life Cycle",
+          "summary": "An iterative end-to-end workflow guiding raw data from problem definition to deployed predictive models.",
           "key_points": [
-            "Structured fits SQL schemas",
-            "Semi-structured uses tags/keys",
-            "Unstructured lacks fixed schema"
+            "Follows CRISP-DM: Business -> Data -> Prep -> Model -> Eval -> Deploy",
+            "Iterative loops return to cleaning if accuracy is low",
+            "Data preparation consumes ~60-80% of project time"
           ],
-          "code_example": "rec={\"id\":101,\"marks\":[90,95]}\nprint(rec[\"marks\"])"
+          "example_text": "steps = [\"Business\",\"Data\",\"Prep\",\"Model\",\"Eval\",\"Deploy\"]\nprint(\" -> \".join(steps))",
+          "code_example": [
+            "steps = [...] -> Stores all 6 lifecycle phases in order.",
+            "print(...) -> Joins phases with arrows to show workflow."
+          ],
+          "code_lines": []
+        },
+        {
+          "name": "Role of Data Scientist",
+          "summary": "Translates business problems into analytical formulations, cleans messy data, builds ML models, and communicates insights.",
+          "key_points": [
+            "Frames hypotheses and selects right algorithms",
+            "Engineers features and validates model generalization",
+            "Visualizes findings for non-technical stakeholders"
+          ],
+          "example_text": "A retail Data Scientist diagnoses why cart abandonment spiked and builds a targeted discount model.",
+          "code_example": "",
+          "code_lines": []
+        },
+        {
+          "name": "Stages in a Data Science Project",
+          "summary": "Concrete execution milestones: 1. Problem Framing, 2. Ingestion, 3. Wrangling, 4. EDA, 5. Modeling, 6. Evaluation, 7. Deployment & Monitoring.",
+          "key_points": [
+            "Each stage has clear deliverables and validation gates",
+            "Model drift monitoring prevents post-launch decay",
+            "Version control tracks code, data, and model artifacts"
+          ],
+          "example_text": "Hospital readmission project: extract EHR records -> impute missing vitals -> train XGBoost -> deploy alert API.",
+          "code_example": "",
+          "code_lines": []
+        },
+        {
+          "name": "Applications of Data Science in various fields",
+          "summary": "Powers healthcare diagnostics, fraud detection, precision agriculture, e-commerce recommendations, and route optimization.",
+          "key_points": [
+            "Healthcare: Medical imaging & disease risk scoring",
+            "Finance: Real-time credit card fraud & algorithmic trading",
+            "Smart Cities: Traffic flow & energy demand forecasting"
+          ],
+          "example_text": "UPI payment apps flag anomalous transactions in milliseconds using classification models.",
+          "code_example": "",
+          "code_lines": []
+        },
+        {
+          "name": "Data Security Issues",
+          "summary": "Protects sensitive datasets against breaches, unauthorized access, re-identification attacks, and model poisoning.",
+          "key_points": [
+            "Encrypt data at rest (AES-256) and in transit (TLS)",
+            "Apply Role-Based Access Control (RBAC) and PII masking",
+            "Prevent adversarial attacks and training data leakage"
+          ],
+          "example_text": "email = \"ravi@anurag.edu.in\"\nprint(email[0] + \"***@\" + email.split(\"@\")[1])",
+          "code_example": [
+            "email = ... -> Stores raw student email (PII).",
+            "print(...) -> Masks username characters while preserving domain."
+          ],
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -174,34 +238,124 @@
       "title": "Unit II: Data Pre-processing & Ethics",
       "topics": [
         {
-          "name": "Data Cleaning & IQR Outliers",
-          "summary": "Resolves missing values, duplicates, and noise. IQR flags points outside [Q1-1.5*IQR, Q3+1.5*IQR].",
+          "name": "Need of Data Pre-processing",
+          "summary": "Raw real-world data is incomplete, noisy, and inconsistent; pre-processing prevents garbage-in, garbage-out model failures.",
           "key_points": [
-            "Impute nulls with mean/median",
-            "drop_duplicates() removes exact repeats",
-            "IQR resists extreme skew"
+            "Eliminates crashes from NaN/null values",
+            "Removes duplicate bias and sensor noise",
+            "Ensures features share compatible scales"
           ],
-          "code_example": "import numpy as np\nx=np.array([10,12,14,15,95]); q1,q3=np.percentile(x,[25,75])\nprint(q3+1.5*(q3-q1))"
+          "example_text": "Raw hospital forms with \"N/A\", negative ages, and mixed date formats cannot be fed directly to ML.",
+          "code_example": "",
+          "code_lines": []
         },
         {
-          "name": "Integration, Reduction & Discretization",
-          "summary": "Integration merges sources; PCA reduces dimensions; pd.cut() bins continuous values into intervals.",
+          "name": "Pre-processing of data and data collection",
+          "summary": "Connects acquisition sources (APIs, databases, sensors, web scraping) directly to schema validation and ingestion checks.",
           "key_points": [
-            "Schema integration resolves conflicts",
-            "PCA finds orthogonal components",
-            "pd.cut() performs equal-width binning"
+            "Verify source reliability, sampling bias, and schema types",
+            "Log metadata, timestamps, and data lineage at capture",
+            "Filter corrupted records early in the ingestion pipeline"
           ],
-          "code_example": "import pandas as pd\nprint(pd.cut(pd.Series([15,35,70]),bins=[0,18,60,100],labels=[\"Y\",\"A\",\"S\"]))"
+          "example_text": "Collecting weather API JSON feeds and validating temperature bounds before saving to CSV.",
+          "code_example": "",
+          "code_lines": []
         },
         {
-          "name": "Data Ethics, Privacy & Bias",
-          "summary": "Protects PII via masking/anonymization, audits algorithmic fairness, and complies with GDPR/DPDP.",
+          "name": "Data Pre-Processing Overview",
+          "summary": "Encompasses four core pillars: Data Cleaning, Data Integration, Data Reduction, and Data Transformation/Discretization.",
           "key_points": [
-            "PII includes names, Aadhaar, emails",
-            "Sampling bias skews subgroup predictions",
-            "Differential privacy adds calibrated noise"
+            "Cleaning fixes errors and missing entries",
+            "Integration unifies multiple tables/sources",
+            "Reduction & Transformation optimize feature representation"
           ],
-          "code_example": "e=\"student@anurag.edu.in\"\nprint(e[0]+\"***@\"+e.split(\"@\")[1])"
+          "example_text": "Preparing multi-branch university exam records into one clean analytical table.",
+          "code_example": "",
+          "code_lines": []
+        },
+        {
+          "name": "Data Cleaning",
+          "summary": "Detects and corrects missing values, duplicate rows, formatting typos, and statistical outliers.",
+          "key_points": [
+            "Impute missing numbers with mean/median; categories with mode",
+            "Use drop_duplicates() to remove repeated records",
+            "Detect outliers via IQR (Q1-1.5*IQR to Q3+1.5*IQR)"
+          ],
+          "example_text": "import pandas as pd\ns = pd.Series([50, 55, None, 60])\nprint(s.fillna(s.median()).tolist())",
+          "code_example": [
+            "import pandas as pd -> Imports Pandas library.",
+            "s = pd.Series(...) -> Creates numeric series with a missing value.",
+            "print(...) -> Replaces None with median (55.0) and prints list."
+          ],
+          "code_lines": []
+        },
+        {
+          "name": "Data Integration and Transformation",
+          "summary": "Integration merges multi-source tables via keys; Transformation normalizes/standardizes scales and encodes categories.",
+          "key_points": [
+            "pd.merge() joins relational tables on primary/foreign keys",
+            "Min-Max scales to; Z-score centers at mean=0, std=1",
+            "One-hot encoding converts text categories into binary columns"
+          ],
+          "example_text": "from sklearn.preprocessing import MinMaxScaler\nvals = [[10],[20],[30]]\nprint(MinMaxScaler().fit_transform(vals).ravel())",
+          "code_example": [
+            "from sklearn.preprocessing import MinMaxScaler -> Imports [0,1] scaler.",
+            "vals = [[10],[20],[30]] -> Defines 2D feature column.",
+            "print(...) -> Scales 10, 20, 30 into 0.0, 0.5, 1.0."
+          ],
+          "code_lines": []
+        },
+        {
+          "name": "Data Reduction",
+          "summary": "Shrinks dataset volume while preserving analytical integrity using feature selection, PCA, or sampling.",
+          "key_points": [
+            "Removes redundant/multicollinear features",
+            "PCA projects high-dimensional data onto top principal components",
+            "Stratified sampling preserves class proportions"
+          ],
+          "example_text": "Reducing 100 correlated sensor columns into 8 principal components explaining 95% variance.",
+          "code_example": "",
+          "code_lines": []
+        },
+        {
+          "name": "Data Discretization",
+          "summary": "Converts continuous numeric attributes into discrete categorical intervals or bins.",
+          "key_points": [
+            "Equal-width binning divides range into uniform intervals",
+            "Equal-frequency (quantile) binning balances bin counts",
+            "Improves interpretability for rule-based models"
+          ],
+          "example_text": "import pandas as pd\nmarks = pd.Series([42, 68, 89])\nprint(pd.cut(marks, [0,50,75,100], labels=[\"Pass\",\"First\",\"Distinction\"]).tolist())",
+          "code_example": [
+            "import pandas as pd -> Imports Pandas.",
+            "marks = pd.Series(...) -> Stores continuous student scores.",
+            "print(...) -> Bins scores into grade categories via pd.cut()."
+          ],
+          "code_lines": []
+        },
+        {
+          "name": "Data Storage and management",
+          "summary": "Organizes structured and unstructured data across relational DBs, data warehouses, and data lakes with ACID/governance controls.",
+          "key_points": [
+            "OLTP databases handle daily transactions; Warehouses handle OLAP analytics",
+            "Parquet/CSV formats store tabular datasets efficiently",
+            "Backup, indexing, and partitioning speed up queries"
+          ],
+          "example_text": "Storing raw clickstream logs in a Data Lake and aggregated KPIs in a SQL Warehouse.",
+          "code_example": "",
+          "code_lines": []
+        },
+        {
+          "name": "Ethical considerations in data collection",
+          "summary": "Ensures informed consent, fairness, transparency, and compliance with privacy regulations (GDPR, India DPDP Act).",
+          "key_points": [
+            "Obtain explicit user consent before collecting personal data",
+            "Audit training datasets for demographic or sampling bias",
+            "Minimize data retention to only what is strictly necessary"
+          ],
+          "example_text": "Anonymizing patient Aadhaar and phone numbers before sharing medical datasets for research.",
+          "code_example": "",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -344,34 +498,95 @@
       "title": "Unit III: Data Wrangling with Pandas",
       "topics": [
         {
-          "name": "Series & DataFrame Architecture",
-          "summary": "Series is 1D labeled array; DataFrame is 2D table of aligned Series sharing an Index.",
+          "name": "Data Manipulation & Introduction to Pandas Objects",
+          "summary": "Pandas provides high-performance labeled data structures (Series, DataFrame, Index) built on NumPy for tabular manipulation.",
           "key_points": [
-            "Built on NumPy for vectorization",
-            "Heterogeneous column dtypes",
-            "Explicit index labels speed lookups"
+            "Vectorized operations avoid slow Python loops",
+            "Handles heterogeneous column types seamlessly",
+            "Core building blocks: Series (1D), DataFrame (2D), Index"
           ],
-          "code_example": "import pandas as pd\ndf=pd.DataFrame({\"N\":[\"A\",\"B\"],\"G\":[8.5,9.1]})\nprint(df.dtypes)"
+          "example_text": "Manipulating a 5,000-row student marks sheet in milliseconds.",
+          "code_example": "",
+          "code_lines": []
         },
         {
-          "name": "Indexing (.loc vs .iloc) & Alignment",
-          "summary": ".loc uses inclusive labels; .iloc uses exclusive integer positions. Arithmetic aligns on index labels.",
+          "name": "Pandas DataFrame Object",
+          "summary": "A 2D labeled tabular data structure with rows and columns, like a spreadsheet or SQL table of aligned Series.",
           "key_points": [
-            "df.loc[\"a\":\"c\"] includes c",
-            "df.iloc[0:2] excludes index 2",
-            "Mismatched labels produce NaN"
+            "Each column can hold a different dtype (int, float, string)",
+            "Supports .head(), .info(), .describe(), and column filtering",
+            "Created from dicts, lists, CSVs, or NumPy arrays"
           ],
-          "code_example": "import pandas as pd\nprint(pd.Series([1,2],index=[\"a\",\"b\"])+pd.Series([3,4],index=[\"b\",\"c\"]))"
+          "example_text": "import pandas as pd\ndf = pd.DataFrame({\"Roll\":[101,102],\"CGPA\":[8.6,9.2]})\nprint(df)",
+          "code_example": [
+            "import pandas as pd -> Imports Pandas.",
+            "df = pd.DataFrame(...) -> Creates a 2-column DataFrame.",
+            "print(df) -> Prints the labeled table."
+          ],
+          "code_lines": []
         },
         {
-          "name": "Missing Data & Nullable Dtypes",
-          "summary": "Uses np.nan or pd.NA. Nullable Int64 keeps integer dtype with missing values.",
+          "name": "The Pandas Index Object",
+          "summary": "An immutable, ordered set-like array storing axis labels for Series and DataFrames, enabling fast O(1) lookups and alignment.",
           "key_points": [
-            "isna() detects missing entries",
-            "int64 upcasts to float64 with NaN",
-            "Int64 holds pd.NA natively"
+            "Immutable after creation for safe sharing across objects",
+            "Supports set operations: union (&), intersection (|), difference",
+            "Enables meaningful row labels instead of plain integers"
           ],
-          "code_example": "import pandas as pd\ns=pd.Series([1,pd.NA,3],dtype=\"Int64\")\nprint(s.fillna(0).tolist())"
+          "example_text": "idx = pd.Index([\"CSE\",\"ECE\",\"AIML\"])\nprint(\"CSE\" in idx)",
+          "code_example": [
+            "idx = pd.Index(...) -> Creates an immutable label index.",
+            "print(...) -> Checks membership in O(1) time (True)."
+          ],
+          "code_lines": []
+        },
+        {
+          "name": "Data Indexing and Selection (Series & DataFrames)",
+          "summary": "Retrieves subsets of rows and columns using label-based .loc[] and integer position-based .iloc[].",
+          "key_points": [
+            "df.loc[row_label, col_label] is inclusive of end slice",
+            "df.iloc[row_pos, col_pos] is exclusive of end slice",
+            "Boolean masking filters rows: df[df[\"CGPA\"] > 8.5]"
+          ],
+          "example_text": "import pandas as pd\ndf = pd.DataFrame({\"M\":[70,90]}, index=[\"A\",\"B\"])\nprint(df.loc[\"B\", \"M\"])",
+          "code_example": [
+            "import pandas as pd -> Imports Pandas.",
+            "df = pd.DataFrame(...) -> Creates DataFrame with custom index A, B.",
+            "print(...) -> Selects row B, column M (90)."
+          ],
+          "code_lines": []
+        },
+        {
+          "name": "Operating on Data in Pandas (Index Preservation & Alignment)",
+          "summary": "Unary functions preserve index labels; binary arithmetic automatically aligns operands by matching index/column labels.",
+          "key_points": [
+            "np.exp(df) keeps original row and column indices intact",
+            "s1 + s2 aligns matching keys and inserts NaN for unmatched keys",
+            "fill_value=0 prevents NaN during misaligned arithmetic"
+          ],
+          "example_text": "import pandas as pd\ns1 = pd.Series([10,20], index=[\"a\",\"b\"])\ns2 = pd.Series([5,15], index=[\"b\",\"c\"])\nprint(s1.add(s2, fill_value=0))",
+          "code_example": [
+            "import pandas as pd -> Imports Pandas.",
+            "s1, s2 = ... -> Defines two Series with partially overlapping indices.",
+            "print(...) -> Aligns on index and fills missing keys with 0."
+          ],
+          "code_lines": []
+        },
+        {
+          "name": "Handling Missing Data, Nullable Dtypes & Null Operations",
+          "summary": "Pandas tracks nulls via np.nan and pd.NA; nullable dtypes (Int64, string) preserve integer types alongside missing values.",
+          "key_points": [
+            "isna() / notna() detect nulls; dropna() removes them",
+            "fillna() imputes constants, forward-fill, or mean/median",
+            "Int64 holds pd.NA without upcasting integers to float64"
+          ],
+          "example_text": "import pandas as pd\ns = pd.Series([10, pd.NA, 30], dtype=\"Int64\")\nprint(s.fillna(20).tolist())",
+          "code_example": [
+            "import pandas as pd -> Imports Pandas.",
+            "s = pd.Series(...) -> Uses nullable Int64 dtype with pd.NA.",
+            "print(...) -> Replaces pd.NA with 20 while keeping integer type."
+          ],
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -514,34 +729,92 @@
       "title": "Unit IV: Model Selection & Evaluation",
       "topics": [
         {
-          "name": "Splits, Cross-Validation & Bootstrap",
-          "summary": "Time-based splits prevent future leakage; K-Fold averages across K folds; Bootstrap samples with replacement.",
+          "name": "Model Selection: Need & Process",
+          "summary": "Model selection chooses the optimal algorithm and hyperparameters that generalize best to unseen test data without overfitting.",
           "key_points": [
-            "Time split keeps chronological order",
-            "K-Fold reduces split variance",
-            "Bootstrap draws ~63.2% unique rows"
+            "Balances bias (underfitting) and variance (overfitting)",
+            "Uses validation data rather than training score alone",
+            "Follows: candidate models -> validation -> metric comparison"
           ],
-          "code_example": "from sklearn.model_selection import KFold\nprint(KFold(5).get_n_splits())"
+          "example_text": "Choosing between Linear Regression, Random Forest, and XGBoost on validation RMSE.",
+          "code_example": "",
+          "code_lines": []
+        },
+        {
+          "name": "Time-Based Split, Cross-Validation & Bootstrap",
+          "summary": "Resampling techniques estimate out-of-sample generalization: Time-Based Split prevents future leakage, K-Fold averages K splits, Bootstrap samples with replacement.",
+          "key_points": [
+            "Time-Based Split trains on past dates and tests on future dates",
+            "K-Fold CV partitions data into K equal folds",
+            "Bootstrap draws N samples with replacement (~63.2% unique)"
+          ],
+          "example_text": "from sklearn.model_selection import KFold\nkf = KFold(n_splits=5)\nprint(\"Folds:\", kf.get_n_splits())",
+          "code_example": [
+            "from sklearn.model_selection import KFold -> Imports K-Fold splitter.",
+            "kf = KFold(n_splits=5) -> Configures 5-fold cross-validation.",
+            "print(...) -> Outputs 5 validation splits."
+          ],
+          "code_lines": []
         },
         {
           "name": "Information Criteria (AIC, BIC, MDL)",
-          "summary": "Balances goodness-of-fit against parameter count to prevent overfitting.",
+          "summary": "Penalized likelihood metrics (AIC, BIC, Minimum Description Length) balance model fit against parameter complexity.",
           "key_points": [
-            "Lower AIC/BIC means better trade-off",
-            "BIC penalizes complexity harder than AIC",
-            "MDL minimizes total code length"
+            "Lower AIC/BIC/MDL indicates a simpler, better-fitting model",
+            "BIC penalizes extra parameters more strongly than AIC",
+            "MDL minimizes total bits needed to encode model + residuals"
           ],
-          "code_example": "import numpy as np\nprint(round(100*np.log(0.25)+6,2))"
+          "example_text": "import numpy as np\naic = 100 * np.log(25.0/100) + 2*3\nprint(\"AIC:\", round(aic, 2))",
+          "code_example": [
+            "import numpy as np -> Imports NumPy for log calculation.",
+            "aic = ... -> Computes AIC = n*ln(RSS/n) + 2k.",
+            "print(...) -> Prints rounded AIC score (-132.63)."
+          ],
+          "code_lines": []
         },
         {
-          "name": "Classification & Regression Metrics",
-          "summary": "Confusion Matrix, Precision, Recall, F1, AUC for classification; MSE, RMSE, R2 for regression.",
+          "name": "Evaluation Metrics & Confusion Matrix",
+          "summary": "Quantifies prediction quality; Confusion Matrix tabulates True Positives (TP), False Positives (FP), True Negatives (TN), and False Negatives (FN).",
           "key_points": [
-            "Precision=TP/(TP+FP); Recall=TP/(TP+FN)",
-            "F1 is harmonic mean of P and R",
-            "RMSE shares target variable units"
+            "Essential for comparing models objectively before deployment",
+            "Choice depends on class balance and business error cost",
+            "Confusion Matrix is the foundation for Accuracy, Precision, Recall"
           ],
-          "code_example": "tp,fp,fn=40,10,5; p=tp/(tp+fp); r=tp/(tp+fn)\nprint(round(2*p*r/(p+r),3))"
+          "example_text": "Spam filter: 90 TP, 5 FP, 10 FN, 895 TN out of 1,000 emails.",
+          "code_example": "",
+          "code_lines": []
+        },
+        {
+          "name": "Classification Metrics (Accuracy, Precision, Recall, F1, AUC)",
+          "summary": "Accuracy = overall correctness; Precision = TP/(TP+FP); Recall = TP/(TP+FN); F1 = harmonic mean; AUC = ROC curve area.",
+          "key_points": [
+            "Use Precision when false alarms are costly (spam)",
+            "Use Recall when missing positives is dangerous (cancer screening)",
+            "F1 and ROC-AUC handle imbalanced classes reliably"
+          ],
+          "example_text": "tp, fp, fn = 40, 10, 5\np = tp/(tp+fp); r = tp/(tp+fn)\nprint(\"F1:\", round(2*p*r/(p+r), 3))",
+          "code_example": [
+            "tp, fp, fn = 40, 10, 5 -> Sets confusion matrix counts.",
+            "p = ...; r = ... -> Calculates Precision (0.80) and Recall (0.889).",
+            "print(...) -> Computes F1-score (0.842)."
+          ],
+          "code_lines": []
+        },
+        {
+          "name": "Regression Metrics (MSE, RMSE, R-Squared)",
+          "summary": "MSE averages squared errors; RMSE takes square root in target units; R-Squared measures variance explained (0 to 1).",
+          "key_points": [
+            "MSE penalizes large outliers quadratically",
+            "RMSE shares exact units with predicted target (e.g., INR/kg)",
+            "R2 = 1 - (SS_res / SS_tot); closer to 1.0 is better"
+          ],
+          "example_text": "import numpy as np\ny, pred = np.array([10,20]), np.array([12,18])\nprint(\"RMSE:\", np.sqrt(np.mean((y-pred)**2)))",
+          "code_example": [
+            "import numpy as np -> Imports NumPy.",
+            "y, pred = ... -> Actual vs predicted target arrays.",
+            "print(...) -> Computes Root Mean Squared Error (2.0)."
+          ],
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -684,34 +957,56 @@
       "title": "Unit V: Data Visualization Principles",
       "topics": [
         {
-          "name": "1D & 2D Plots (Box, Waterfall, Area, KDE)",
-          "summary": "1D shows distributions (Hist, Box, KDE); 2D shows relationships/deltas (Scatter, Area, Waterfall).",
+          "name": "One-Dimensional Plots (Pie Chart, Bar Chart)",
+          "summary": "Visualizes single categorical or discrete variable frequencies and proportions across categories.",
           "key_points": [
-            "Box plot shows median, IQR, outliers",
-            "Waterfall shows cumulative +/- deltas",
-            "KDE estimates smooth density"
+            "Bar charts compare category counts/magnitudes accurately",
+            "Pie charts show part-to-whole percentages (best for <=5 slices)",
+            "Always label axes and sort bars for clarity"
           ],
-          "code_example": "d=[12,15,14,19,22,35]\nprint(sorted(d)[len(d)//2])"
+          "example_text": "Plotting branch-wise student enrollment across CSE, AIML, and ECE.",
+          "code_example": "",
+          "code_lines": []
         },
         {
-          "name": "Multivariate Plots (Heat Map, Tree Map, Subplots)",
-          "summary": "Heat maps color-code matrices; Tree maps show hierarchy; Subplots build multi-panel grids.",
+          "name": "Two-Dimensional Plots (Histogram, Line, Scatter, Waterfall, Area)",
+          "summary": "Displays distributions and relationships between two continuous or time-ordered variables.",
           "key_points": [
-            "Heatmaps reveal feature correlation",
-            "plt.subplots(r,c) creates grids",
-            "Treemaps size rectangles by value"
+            "Histogram bins continuous frequency; Line tracks time trends",
+            "Scatter reveals correlation/clusters between X and Y",
+            "Waterfall shows cumulative +/- steps; Area shows volume over time"
           ],
-          "code_example": "import matplotlib.pyplot as plt\nf,ax=plt.subplots(1,2); print(len(ax))"
+          "example_text": "Tracking monthly Nifty index trends (Line) vs P/E ratio and returns (Scatter).",
+          "code_example": "",
+          "code_lines": []
         },
         {
-          "name": "Matplotlib vs Seaborn Aesthetics",
-          "summary": "Matplotlib gives low-level control; Seaborn provides high-level statistical plots with DataFrame support.",
+          "name": "Heat Map, Box and Whisker Plot, Density Plot & Tree Map",
+          "summary": "Specialized statistical and hierarchical visuals for matrices, distributions, and nested proportions.",
           "key_points": [
-            "Seaborn accepts DataFrames directly",
-            "sns.heatmap(annot=True) labels cells",
-            "plt.tight_layout() fixes overlap"
+            "Box & Whisker displays median, IQR box, and outlier dots",
+            "Heat Map encodes 2D correlation/pivot values via color",
+            "Density Plot (KDE) smooths distributions; Tree Map nests rectangles"
           ],
-          "code_example": "import seaborn as sns\nprint(sns.__name__)"
+          "example_text": "Correlation heatmap highlighting strongly correlated features before regression.",
+          "code_example": "",
+          "code_lines": []
+        },
+        {
+          "name": "Sub Plots, Matplotlib & Seaborn Styles",
+          "summary": "Subplots arrange multiple charts in a figure grid; Matplotlib controls low-level elements while Seaborn adds statistical themes.",
+          "key_points": [
+            "plt.subplots(nrows, ncols) creates multi-panel dashboards",
+            "Seaborn styles (whitegrid, darkgrid, ticks) polish aesthetics",
+            "plt.tight_layout() prevents overlapping titles and labels"
+          ],
+          "example_text": "import matplotlib.pyplot as plt\nfig, ax = plt.subplots(1, 2)\nprint(\"Panels:\", len(ax))",
+          "code_example": [
+            "import matplotlib.pyplot as plt -> Imports Matplotlib pyplot.",
+            "fig, ax = plt.subplots(1, 2) -> Creates 1-row, 2-column subplot grid.",
+            "print(...) -> Confirms 2 subplot axes objects created."
+          ],
+          "code_lines": []
         }
       ],
       "sample_questions": [
