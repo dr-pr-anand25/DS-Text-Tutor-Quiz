@@ -41,10 +41,7 @@
             "Data preparation consumes ~60-80% of project time"
           ],
           "example_text": "steps = [\"Business\",\"Data\",\"Prep\",\"Model\",\"Eval\",\"Deploy\"]\nprint(\" -> \".join(steps))",
-          "code_example": [
-            "steps = [...] -> Stores all 6 lifecycle phases in order.",
-            "print(...) -> Joins phases with arrows to show workflow."
-          ],
+          "code_example": "",
           "code_lines": []
         },
         {
@@ -92,10 +89,7 @@
             "Prevent adversarial attacks and training data leakage"
           ],
           "example_text": "email = \"ravi@anurag.edu.in\"\nprint(email[0] + \"***@\" + email.split(\"@\")[1])",
-          "code_example": [
-            "email = ... -> Stores raw student email (PII).",
-            "print(...) -> Masks username characters while preserving domain."
-          ],
+          "code_example": "",
           "code_lines": []
         }
       ],
@@ -282,11 +276,7 @@
             "Detect outliers via IQR (Q1-1.5*IQR to Q3+1.5*IQR)"
           ],
           "example_text": "import pandas as pd\ns = pd.Series([50, 55, None, 60])\nprint(s.fillna(s.median()).tolist())",
-          "code_example": [
-            "import pandas as pd -> Imports Pandas library.",
-            "s = pd.Series(...) -> Creates numeric series with a missing value.",
-            "print(...) -> Replaces None with median (55.0) and prints list."
-          ],
+          "code_example": "",
           "code_lines": []
         },
         {
@@ -298,11 +288,7 @@
             "One-hot encoding converts text categories into binary columns"
           ],
           "example_text": "from sklearn.preprocessing import MinMaxScaler\nvals = [[10],[20],[30]]\nprint(MinMaxScaler().fit_transform(vals).ravel())",
-          "code_example": [
-            "from sklearn.preprocessing import MinMaxScaler -> Imports [0,1] scaler.",
-            "vals = [[10],[20],[30]] -> Defines 2D feature column.",
-            "print(...) -> Scales 10, 20, 30 into 0.0, 0.5, 1.0."
-          ],
+          "code_example": "",
           "code_lines": []
         },
         {
@@ -326,11 +312,7 @@
             "Improves interpretability for rule-based models"
           ],
           "example_text": "import pandas as pd\nmarks = pd.Series([42, 68, 89])\nprint(pd.cut(marks, [0,50,75,100], labels=[\"Pass\",\"First\",\"Distinction\"]).tolist())",
-          "code_example": [
-            "import pandas as pd -> Imports Pandas.",
-            "marks = pd.Series(...) -> Stores continuous student scores.",
-            "print(...) -> Bins scores into grade categories via pd.cut()."
-          ],
+          "code_example": "",
           "code_lines": []
         },
         {
@@ -518,11 +500,7 @@
             "Created from dicts, lists, CSVs, or NumPy arrays"
           ],
           "example_text": "import pandas as pd\ndf = pd.DataFrame({\"Roll\":[101,102],\"CGPA\":[8.6,9.2]})\nprint(df)",
-          "code_example": [
-            "import pandas as pd -> Imports Pandas.",
-            "df = pd.DataFrame(...) -> Creates a 2-column DataFrame.",
-            "print(df) -> Prints the labeled table."
-          ],
+          "code_example": "",
           "code_lines": []
         },
         {
@@ -534,10 +512,7 @@
             "Enables meaningful row labels instead of plain integers"
           ],
           "example_text": "idx = pd.Index([\"CSE\",\"ECE\",\"AIML\"])\nprint(\"CSE\" in idx)",
-          "code_example": [
-            "idx = pd.Index(...) -> Creates an immutable label index.",
-            "print(...) -> Checks membership in O(1) time (True)."
-          ],
+          "code_example": "",
           "code_lines": []
         },
         {
@@ -549,11 +524,7 @@
             "Boolean masking filters rows: df[df[\"CGPA\"] > 8.5]"
           ],
           "example_text": "import pandas as pd\ndf = pd.DataFrame({\"M\":[70,90]}, index=[\"A\",\"B\"])\nprint(df.loc[\"B\", \"M\"])",
-          "code_example": [
-            "import pandas as pd -> Imports Pandas.",
-            "df = pd.DataFrame(...) -> Creates DataFrame with custom index A, B.",
-            "print(...) -> Selects row B, column M (90)."
-          ],
+          "code_example": "",
           "code_lines": []
         },
         {
@@ -565,11 +536,7 @@
             "fill_value=0 prevents NaN during misaligned arithmetic"
           ],
           "example_text": "import pandas as pd\ns1 = pd.Series([10,20], index=[\"a\",\"b\"])\ns2 = pd.Series([5,15], index=[\"b\",\"c\"])\nprint(s1.add(s2, fill_value=0))",
-          "code_example": [
-            "import pandas as pd -> Imports Pandas.",
-            "s1, s2 = ... -> Defines two Series with partially overlapping indices.",
-            "print(...) -> Aligns on index and fills missing keys with 0."
-          ],
+          "code_example": "",
           "code_lines": []
         },
         {
@@ -581,11 +548,7 @@
             "Int64 holds pd.NA without upcasting integers to float64"
           ],
           "example_text": "import pandas as pd\ns = pd.Series([10, pd.NA, 30], dtype=\"Int64\")\nprint(s.fillna(20).tolist())",
-          "code_example": [
-            "import pandas as pd -> Imports Pandas.",
-            "s = pd.Series(...) -> Uses nullable Int64 dtype with pd.NA.",
-            "print(...) -> Replaces pd.NA with 20 while keeping integer type."
-          ],
+          "code_example": "",
           "code_lines": []
         }
       ],
@@ -749,11 +712,7 @@
             "Bootstrap draws N samples with replacement (~63.2% unique)"
           ],
           "example_text": "from sklearn.model_selection import KFold\nkf = KFold(n_splits=5)\nprint(\"Folds:\", kf.get_n_splits())",
-          "code_example": [
-            "from sklearn.model_selection import KFold -> Imports K-Fold splitter.",
-            "kf = KFold(n_splits=5) -> Configures 5-fold cross-validation.",
-            "print(...) -> Outputs 5 validation splits."
-          ],
+          "code_example": "",
           "code_lines": []
         },
         {
@@ -765,11 +724,7 @@
             "MDL minimizes total bits needed to encode model + residuals"
           ],
           "example_text": "import numpy as np\naic = 100 * np.log(25.0/100) + 2*3\nprint(\"AIC:\", round(aic, 2))",
-          "code_example": [
-            "import numpy as np -> Imports NumPy for log calculation.",
-            "aic = ... -> Computes AIC = n*ln(RSS/n) + 2k.",
-            "print(...) -> Prints rounded AIC score (-132.63)."
-          ],
+          "code_example": "",
           "code_lines": []
         },
         {
@@ -793,11 +748,7 @@
             "F1 and ROC-AUC handle imbalanced classes reliably"
           ],
           "example_text": "tp, fp, fn = 40, 10, 5\np = tp/(tp+fp); r = tp/(tp+fn)\nprint(\"F1:\", round(2*p*r/(p+r), 3))",
-          "code_example": [
-            "tp, fp, fn = 40, 10, 5 -> Sets confusion matrix counts.",
-            "p = ...; r = ... -> Calculates Precision (0.80) and Recall (0.889).",
-            "print(...) -> Computes F1-score (0.842)."
-          ],
+          "code_example": "",
           "code_lines": []
         },
         {
@@ -809,11 +760,7 @@
             "R2 = 1 - (SS_res / SS_tot); closer to 1.0 is better"
           ],
           "example_text": "import numpy as np\ny, pred = np.array([10,20]), np.array([12,18])\nprint(\"RMSE:\", np.sqrt(np.mean((y-pred)**2)))",
-          "code_example": [
-            "import numpy as np -> Imports NumPy.",
-            "y, pred = ... -> Actual vs predicted target arrays.",
-            "print(...) -> Computes Root Mean Squared Error (2.0)."
-          ],
+          "code_example": "",
           "code_lines": []
         }
       ],
@@ -1001,11 +948,7 @@
             "plt.tight_layout() prevents overlapping titles and labels"
           ],
           "example_text": "import matplotlib.pyplot as plt\nfig, ax = plt.subplots(1, 2)\nprint(\"Panels:\", len(ax))",
-          "code_example": [
-            "import matplotlib.pyplot as plt -> Imports Matplotlib pyplot.",
-            "fig, ax = plt.subplots(1, 2) -> Creates 1-row, 2-column subplot grid.",
-            "print(...) -> Confirms 2 subplot axes objects created."
-          ],
+          "code_example": "",
           "code_lines": []
         }
       ],
@@ -1156,7 +1099,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import numpy as np\na = np.arange(1, 13).reshape(3, 4)\nprint(a[1:, ::2])"
+          "code_example": "import numpy as np\na = np.arange(1, 13).reshape(3, 4)\nprint(a[1:, ::2])",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -1277,7 +1221,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import numpy as np\nA = np.array([[2, 1], [1, 3]]); b = np.array([5, 10])\nprint(np.round(np.linalg.solve(A, b), 2))"
+          "code_example": "import numpy as np\nA = np.array([[2, 1], [1, 3]]); b = np.array([5, 10])\nprint(np.round(np.linalg.solve(A, b), 2))",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -1398,7 +1343,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"Roll\":[101,102], \"Marks\":[85,92]})\ndf[\"Grade\"] = [\"A\", \"O\"]; print(df)"
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"Roll\":[101,102], \"Marks\":[85,92]})\ndf[\"Grade\"] = [\"A\", \"O\"]; print(df)",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -1519,7 +1465,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import pandas as pd\ndf = pd.read_json(\"[{\\\"id\\\":1,\\\"score\\\":90}]\")\nprint(df.info())"
+          "code_example": "import pandas as pd\ndf = pd.read_json(\"[{\\\"id\\\":1,\\\"score\\\":90}]\")\nprint(df.info())",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -1640,7 +1587,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import pandas as pd\ns = pd.Series([10, 12, 13, 14, 15, 100])\nq1, q3 = s.quantile([0.25, 0.75]); iqr = q3 - q1\nprint(s[(s >= q1 - 1.5*iqr) & (s <= q3 + 1.5*iqr)].tolist())"
+          "code_example": "import pandas as pd\ns = pd.Series([10, 12, 13, 14, 15, 100])\nq1, q3 = s.quantile([0.25, 0.75]); iqr = q3 - q1\nprint(s[(s >= q1 - 1.5*iqr) & (s <= q3 + 1.5*iqr)].tolist())",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -1761,7 +1709,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import pandas as pd\nd1 = pd.DataFrame({\"id\":[1,2], \"name\":[\"A\",\"B\"]})\nd2 = pd.DataFrame({\"id\":[1,2], \"marks\":[88,94]})\nprint(pd.merge(d1, d2, on=\"id\", how=\"inner\"))"
+          "code_example": "import pandas as pd\nd1 = pd.DataFrame({\"id\":[1,2], \"name\":[\"A\",\"B\"]})\nd2 = pd.DataFrame({\"id\":[1,2], \"marks\":[88,94]})\nprint(pd.merge(d1, d2, on=\"id\", how=\"inner\"))",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -1882,7 +1831,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import pandas as pd\nfrom sklearn.preprocessing import StandardScaler\ndf = pd.DataFrame({\"dept\":[\"CSE\",\"ECE\"], \"sal\":[50000,60000]})\ndf[\"z\"] = StandardScaler().fit_transform(df[[\"sal\"]])\nprint(pd.get_dummies(df, columns=[\"dept\"]))"
+          "code_example": "import pandas as pd\nfrom sklearn.preprocessing import StandardScaler\ndf = pd.DataFrame({\"dept\":[\"CSE\",\"ECE\"], \"sal\":[50000,60000]})\ndf[\"z\"] = StandardScaler().fit_transform(df[[\"sal\"]])\nprint(pd.get_dummies(df, columns=[\"dept\"]))",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -2003,7 +1953,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"x\":[1,2,2,100], \"y\":[10,20,20,30]}).drop_duplicates()\ndf[\"xn\"] = (df[\"x\"]-df[\"x\"].min())/(df[\"x\"].max()-df[\"x\"].min())\nprint(df)"
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"x\":[1,2,2,100], \"y\":[10,20,20,30]}).drop_duplicates()\ndf[\"xn\"] = (df[\"x\"]-df[\"x\"].min())/(df[\"x\"].max()-df[\"x\"].min())\nprint(df)",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -2124,7 +2075,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import pandas as pd\nidx = pd.MultiIndex.from_tuples([(\"CSE\",1),(\"CSE\",2),(\"AIML\",1)], names=[\"Dept\",\"Sem\"])\ns = pd.Series([85, 88, 91], index=idx)\nprint(s.loc[\"CSE\"])"
+          "code_example": "import pandas as pd\nidx = pd.MultiIndex.from_tuples([(\"CSE\",1),(\"CSE\",2),(\"AIML\",1)], names=[\"Dept\",\"Sem\"])\ns = pd.Series([85, 88, 91], index=idx)\nprint(s.loc[\"CSE\"])",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -2245,7 +2197,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import pandas as pd\ns = pd.Series([10.0, None, 30.0, None, 50.0])\nprint(s.interpolate().tolist())"
+          "code_example": "import pandas as pd\ns = pd.Series([10.0, None, 30.0, None, 50.0])\nprint(s.interpolate().tolist())",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -2366,7 +2319,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"Dept\":[\"CSE\",\"CSE\",\"AIML\"], \"Sem\":[1,2,1], \"Pass\":[92,95,90]})\nprint(df.pivot_table(index=\"Dept\", columns=\"Sem\", values=\"Pass\", fill_value=0))"
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"Dept\":[\"CSE\",\"CSE\",\"AIML\"], \"Sem\":[1,2,1], \"Pass\":[92,95,90]})\nprint(df.pivot_table(index=\"Dept\", columns=\"Sem\", values=\"Pass\", fill_value=0))",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -2487,7 +2441,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import numpy as np\nd = np.random.normal(50, 10, 1000)\nprint(round(d.mean(), 1), round(d.std(), 1))"
+          "code_example": "import numpy as np\nd = np.random.normal(50, 10, 1000)\nprint(round(d.mean(), 1), round(d.std(), 1))",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -2608,7 +2563,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "import statsmodels.formula.api as smf\nfrom sklearn.datasets import load_iris\nir = load_iris(as_frame=True).frame\nir.columns = [c.replace(\" (cm)\",\"\").replace(\" \",\"_\") for c in ir.columns]\nm = smf.ols(\"petal_length ~ sepal_length\", data=ir).fit()\nprint(round(m.rsquared, 3))"
+          "code_example": "import statsmodels.formula.api as smf\nfrom sklearn.datasets import load_iris\nir = load_iris(as_frame=True).frame\nir.columns = [c.replace(\" (cm)\",\"\").replace(\" \",\"_\") for c in ir.columns]\nm = smf.ols(\"petal_length ~ sepal_length\", data=ir).fit()\nprint(round(m.rsquared, 3))",
+          "code_lines": []
         }
       ],
       "sample_questions": [
@@ -2729,7 +2685,8 @@
             "Verify shapes & dtypes",
             "Execute step-by-step"
           ],
-          "code_example": "from sklearn.datasets import load_iris\ndf = load_iris(as_frame=True).frame\nprint(df.iloc[:, :4].corr().round(2))"
+          "code_example": "from sklearn.datasets import load_iris\ndf = load_iris(as_frame=True).frame\nprint(df.iloc[:, :4].corr().round(2))",
+          "code_lines": []
         }
       ],
       "sample_questions": [
