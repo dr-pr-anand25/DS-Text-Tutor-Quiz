@@ -6,10 +6,10 @@ from tutor_core import load_kb, get_available_units_and_weeks, get_syllabus_topi
 st.set_page_config(page_title="Data Science Text Tutor & Quiz", layout="wide")
 st.markdown("""<style>
 div.block-container{padding-top:1.5rem;padding-bottom:0.5rem;}
-section[data-testid="stSidebar"] button[data-testid="baseButton-secondary"]{background:transparent!important;border:none!important;padding:1px 2px!important;min-height:0!important;height:auto!important;text-align:left!important;justify-content:flex-start!important;color:#1a56db!important;text-decoration:underline!important;font-size:0.86rem!important;line-height:1.25!important;box-shadow:none!important;}
-section[data-testid="stSidebar"] button[data-testid="baseButton-secondary"]:hover{color:#0f296e!important;background:#eef2ff!important;}
+section[data-testid="stSidebar"] button[kind="secondary"]{background:transparent!important;border:none!important;padding:1px 2px!important;min-height:0!important;height:auto!important;text-align:left!important;justify-content:flex-start!important;color:#1a56db!important;text-decoration:underline!important;font-size:0.86rem!important;line-height:1.25!important;box-shadow:none!important;}
+section[data-testid="stSidebar"] button[kind="secondary"]:hover{color:#0f296e!important;background:#eef2ff!important;}
 section[data-testid="stSidebar"] div[data-testid="stVerticalBlock"]{gap:0.15rem!important;}
-section[data-testid="stSidebar"] button[data-testid="baseButton-primary"]{background:#d93025!important;color:#ffffff!important;border:1px solid #b3261e!important;border-radius:6px!important;text-decoration:none!important;padding:0.42rem 0.75rem!important;justify-content:center!important;margin-top:0.35rem!important;font-weight:600!important;}
+section[data-testid="stSidebar"] button[kind="primary"]{background:#d93025!important;color:#ffffff!important;border:1px solid #b3261e!important;border-radius:6px!important;text-decoration:none!important;padding:0.42rem 0.75rem!important;justify-content:center!important;margin-top:0.35rem!important;font-weight:600!important;}
 .fac-footer{margin-top:1.1rem;padding-top:0.5rem;border-top:1px solid #e2e8f0;font-size:0.74rem;color:#64748b;line-height:1.3;}
 </style>""", unsafe_allow_html=True)
 
@@ -26,7 +26,7 @@ with st.sidebar:
     st.markdown("**Syllabus Topics**")
     topics = get_syllabus_topics(kb, sel)
     for i, t in enumerate(topics):
-        if st.button(f"{i+1}. {t['name']}", key=f"tp_{sel}_{i}"):
+        if st.button(f"{i+1}. {t['name']}", key=f"tp_{sel}_{i}", type="secondary"):
             st.session_state.update({"t_idx": i, "mode": "topic", "custom_q": ""})
     if st.button("Ready to take Quiz", type="primary", use_container_width=True):
         st.session_state.update({"mode": "quiz", "sub": False, "qs": generate_quiz(kb, sel, 10)})
