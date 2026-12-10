@@ -2312,15 +2312,62 @@
       "title": "Lab-Week 11: Box Plots, Pivot Tables & Heat Maps",
       "topics": [
         {
-          "name": "Box Plots, Pivot Tables & Heat Maps",
-          "summary": "Reshapes long data into a 2D summary matrix using pivot_table().",
+          "name": "a. Box plot",
+          "summary": "Visualizes distribution quartiles (25th, 50th median, 75th), Interquartile Range (IQR) box, whiskers, and outlier points across categories.",
           "key_points": [
-            "Box Plots, Pivot Tables & Heat Maps",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "Center line inside the box represents the median (50th percentile)",
+            "Box height spans Q1 to Q3 (IQR = Q3 - Q1)",
+            "Points beyond 1.5 * IQR whiskers are plotted as outliers"
           ],
-          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"Dept\":[\"CSE\",\"CSE\",\"AIML\"], \"Sem\":[1,2,1], \"Pass\":[92,95,90]})\nprint(df.pivot_table(index=\"Dept\", columns=\"Sem\", values=\"Pass\", fill_value=0))",
-          "code_lines": []
+          "example_text": "Comparing exam score spread across CSE, AIML, and ECE branches.",
+          "code_example": "import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.DataFrame({'Dept': ['CSE','CSE','CSE','AIML','AIML','AIML'], 'Marks': [68, 82, 95, 74, 88, 91]})\nsns.boxplot(x='Dept', y='Marks', data=df, palette='Set2')\nplt.title('Department-wise Marks Box Plot')\nplt.show()",
+          "code_lines": [
+            "Loads Pandas for tabular data creation.",
+            "Loads Seaborn for high-level statistical box plots.",
+            "Loads Matplotlib pyplot to title and render the chart.",
+            "Creates a DataFrame of student exam marks grouped by department.",
+            "Draws side-by-side box plots showing median, IQR, and whiskers for each department.",
+            "Adds a descriptive title at the top of the box plot.",
+            "Displays the rendered box plot figure on screen."
+          ]
+        },
+        {
+          "name": "b. Pivot Tables",
+          "summary": "Reshapes long transactional records into a 2-dimensional aggregated summary matrix indexed by row and column categories.",
+          "key_points": [
+            "Groups data simultaneously by index (rows) and columns",
+            "Applies aggregation functions like mean, sum, or count",
+            "fill_value=0 replaces missing category intersections cleanly"
+          ],
+          "example_text": "Summarizing average pass percentages across Departments and Semesters.",
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({'Dept': ['CSE','CSE','AIML','AIML'], 'Sem':, 'PassPct': [92.5, 95.0, 90.0, 94.5]})\npiv = df.pivot_table(index='Dept', columns='Sem', values='PassPct', aggfunc='mean', fill_value=0)\nprint(piv)",
+          "code_lines": [
+            "Imports the Pandas data manipulation library.",
+            "Creates a long-format DataFrame of pass percentages by department and semester.",
+            "Reshapes the table so Departments become rows, Semesters become columns, and cells show mean pass percentage.",
+            "Prints the resulting 2D summary pivot table."
+          ]
+        },
+        {
+          "name": "c. Heat Maps",
+          "summary": "Encodes 2-dimensional matrix or correlation values as a color-intensity grid with numeric cell annotations.",
+          "key_points": [
+            "Color gradients make high and low matrix values immediately visible",
+            "annot=True prints the exact numerical value inside every cell",
+            "Ideal for feature correlation matrices and pivot tables"
+          ],
+          "example_text": "Visualizing pairwise correlation across student attendance, internal, and external marks.",
+          "code_example": "import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.DataFrame({'Attendance':, 'Internal':, 'External': [55, 68, 72, 48]})\ncorr_matrix = df.corr()\nsns.heatmap(corr_matrix, annot=True, cmap='coolwarm', fmt='.2f')\nplt.title('Feature Correlation Heat Map')\nplt.show()",
+          "code_lines": [
+            "Imports Pandas to compute the correlation matrix.",
+            "Imports Seaborn to render the color-coded heat map.",
+            "Imports Matplotlib pyplot for chart title and display.",
+            "Creates a DataFrame of student Attendance, Internal, and External scores.",
+            "Computes pairwise Pearson correlation coefficients (-1 to +1) across all columns.",
+            "Plots the correlation matrix as a heat map with 2-decimal numbers inside each colored cell.",
+            "Sets the title of the heat map visualization.",
+            "Displays the heat map window on screen."
+          ]
         }
       ],
       "sample_questions": [
@@ -2434,15 +2481,84 @@
       "title": "Lab-Week 12: Distributions, Kernel Density Estimation (KDE) Density, Scatter & Histograms",
       "topics": [
         {
-          "name": "Distributions, Kernel Density Estimation (KDE) Density, Scatter & Histograms",
-          "summary": "Generates a normal distribution for histogram and Kernel Density Estimation (KDE) density plots.",
+          "name": "a. Normal curves",
+          "summary": "Plots theoretical and empirical Gaussian bell curves defined by mean (mu) and standard deviation (sigma).",
           "key_points": [
-            "Distributions, Kernel Density Estimation (KDE) Density, Scatter & Histograms",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "Symmetric bell shape centered at the mean",
+            "68-95-99.7 rule governs observations within 1, 2, and 3 standard deviations",
+            "scipy.stats.norm.pdf() computes smooth probability density heights"
           ],
-          "code_example": "import numpy as np\nd = np.random.normal(50, 10, 1000)\nprint(round(d.mean(), 1), round(d.std(), 1))",
-          "code_lines": []
+          "example_text": "Plotting a normal distribution curve for standardized test scores (mean=50, std=10).",
+          "code_example": "import numpy as np\nimport matplotlib.pyplot as plt\nfrom scipy.stats import norm\nx = np.linspace(10, 90, 200)\ny = norm.pdf(x, loc=50, scale=10)\nplt.plot(x, y, color='navy', linewidth=2)\nplt.title('Normal Distribution Curve (Mean=50, SD=10)')\nplt.show()",
+          "code_lines": [
+            "Imports NumPy to generate evenly spaced x-axis values.",
+            "Imports Matplotlib pyplot to draw the bell curve.",
+            "Imports the normal distribution probability density function from SciPy.",
+            "Generates 200 evenly spaced points between 10 and 90.",
+            "Calculates the Gaussian bell-curve height at each point for mean=50 and std=10.",
+            "Plots the smooth navy blue normal curve.",
+            "Adds the chart title showing mean and standard deviation.",
+            "Renders the normal curve plot."
+          ]
+        },
+        {
+          "name": "b. Density and contour plots",
+          "summary": "Uses Kernel Density Estimation (KDE) to visualize smooth 1D probability curves and 2D bivariate contour levels.",
+          "key_points": [
+            "1D KDE smooths noisy histograms into a continuous density curve",
+            "2D contour plots show joint concentration rings of two variables",
+            "fill=True shades the area under the density curve"
+          ],
+          "example_text": "Visualizing smooth probability density of student CGPA scores.",
+          "code_example": "import seaborn as sns\nimport matplotlib.pyplot as plt\ncgpa = [7.2, 7.8, 8.1, 8.3, 8.5, 8.6, 8.9, 9.1, 9.4]\nsns.kdeplot(data=cgpa, fill=True, color='teal')\nplt.title('CGPA Kernel Density Estimation (KDE) Plot')\nplt.show()",
+          "code_lines": [
+            "Imports Seaborn for statistical density plotting.",
+            "Imports Matplotlib pyplot for labeling and display.",
+            "Defines sample student CGPA observations.",
+            "Computes and plots a shaded smooth Kernel Density Estimation curve.",
+            "Sets the plot title.",
+            "Displays the density plot."
+          ]
+        },
+        {
+          "name": "c. Correlation and scatter plots",
+          "summary": "Displays paired (X, Y) observations as points with a linear regression trendline to reveal direction and strength of correlation.",
+          "key_points": [
+            "Positive slope indicates positive correlation; negative slope indicates inverse relation",
+            "sns.regplot() overlays a best-fit linear trendline and 95% confidence band",
+            "Helps spot clusters and bivariate outliers"
+          ],
+          "example_text": "Analyzing the linear relationship between daily study hours and exam marks.",
+          "code_example": "import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.DataFrame({'StudyHours':, 'Marks': [42, 51, 63, 72, 84, 93]})\nsns.regplot(x='StudyHours', y='Marks', data=df, color='darkred')\nplt.title('Study Hours vs Exam Marks (Scatter & Trendline)')\nplt.show()",
+          "code_lines": [
+            "Imports Pandas to store paired study hours and marks.",
+            "Imports Seaborn for scatter and regression trendline plotting.",
+            "Imports Matplotlib pyplot to title and show the graph.",
+            "Creates a DataFrame pairing StudyHours with exam Marks.",
+            "Plots each student as a scatter dot and fits a linear regression line with confidence shading.",
+            "Adds the title to the scatter plot.",
+            "Displays the plot on screen."
+          ]
+        },
+        {
+          "name": "d. Histograms",
+          "summary": "Groups continuous numerical values into contiguous intervals (bins) to show frequency distribution, skewness, and peaks.",
+          "key_points": [
+            "Each bar height represents the count or density of observations inside that bin",
+            "Choosing an appropriate bin count reveals true distribution shape",
+            "kde=True overlays a smooth density curve on top of the bars"
+          ],
+          "example_text": "Plotting frequency distribution of 200 simulated exam scores.",
+          "code_example": "import numpy as np\nimport seaborn as sns\nimport matplotlib.pyplot as plt\nscores = np.random.normal(loc=70, scale=12, size=200)\nsns.histplot(scores, bins=12, kde=True, color='royalblue')\nplt.title('Exam Score Frequency Histogram')\nplt.show()",
+          "code_lines": [
+            "Imports NumPy to simulate sample exam scores.",
+            "Imports Seaborn for histogram and KDE overlay.",
+            "Imports Matplotlib pyplot to label and display the chart.",
+            "Generates 200 realistic exam scores centered around 70.",
+            "Divides scores into 12 bins and draws frequency bars with a smooth KDE curve.",
+            "Sets the histogram title.",
+            "Renders the histogram on screen."
+          ]
         }
       ],
       "sample_questions": [
