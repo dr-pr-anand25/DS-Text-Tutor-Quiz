@@ -1,0 +1,2547 @@
+{
+  "sections": {
+    "Unit I": {
+      "kind": "Theory",
+      "title": "Unit I: Intro to Data Science & Lifecycle",
+      "topics": [
+        {
+          "name": "Data Science vs BI & AI",
+          "summary": "Data Science blends stats, code, and domain expertise for predictions. BI summarizes historical data; AI builds autonomous systems.",
+          "key_points": [
+            "Predictive modeling & experimentation",
+            "BI focuses on descriptive dashboards",
+            "AI automates decisions"
+          ],
+          "code_example": "import pandas as pd\ndf=pd.DataFrame({\"s\":[10,20,30]})\nprint(df[\"s\"].mean())"
+        },
+        {
+          "name": "Data Science Lifecycle & CRISP-DM",
+          "summary": "Covers Business Understanding, Data Understanding, Preparation, Modeling, Evaluation, and Deployment.",
+          "key_points": [
+            "CRISP-DM has 6 iterative phases",
+            "Data prep takes ~60-80% of effort",
+            "Deployment serves models in production"
+          ],
+          "code_example": "steps = [\n  \"Business Understanding\",\n  \"Data Understanding\",\n  \"Data Preparation\",\n  \"Modeling\",\n  \"Evaluation\",\n  \"Deployment\"\n]\nprint(\"->\".join(steps))"
+        },
+        {
+          "name": "Types of Data & Datafication",
+          "summary": "Structured (tables), Semi-structured (JSON/XML), and Unstructured (text/images). Datafication turns actions into data.",
+          "key_points": [
+            "Structured fits SQL schemas",
+            "Semi-structured uses tags/keys",
+            "Unstructured lacks fixed schema"
+          ],
+          "code_example": "rec={\"id\":101,\"marks\":[90,95]}\nprint(rec[\"marks\"])"
+        }
+      ],
+      "sample_questions": [
+        "Explain Data Science vs BI & AI in Unit I.",
+        "Key takeaways of Data Science vs BI & AI?",
+        "Explain Data Science Lifecycle & CRISP-DM in Unit I.",
+        "Key takeaways of Data Science Lifecycle & CRISP-DM?",
+        "Explain Types of Data & Datafication in Unit I.",
+        "Key takeaways of Types of Data & Datafication?"
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Unit I] Best description of Data Science vs BI & AI?",
+          "options": [
+            "Predictive modeling & experimentation",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "Predictive modeling & experimentation",
+          "explanation": "Data Science blends stats, code, and domain expertise for predictions. BI summarizes historical data; AI builds autonomous systems."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit I] True about Data Science vs BI & AI?",
+          "options": [
+            "BI focuses on descriptive dashboards",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "BI focuses on descriptive dashboards",
+          "explanation": "BI focuses on descriptive dashboards"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit I Fill] Complete: AI _____ decisions",
+          "answer": "automates",
+          "explanation": "AI automates decisions"
+        },
+        {
+          "type": "short",
+          "question": "[Unit I Short] Summarize Data Science vs BI & AI in 1-2 sentences.",
+          "answer": "Data Science blends stats, code, and domain expertise for predictions. BI summarizes historical data; AI builds autonomous systems.",
+          "keywords": [
+            "data",
+            "science"
+          ],
+          "explanation": "Data Science blends stats, code, and domain expertise for predictions. BI summarizes historical data; AI builds autonomous systems."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit I] Best description of Data Science Lifecycle & CRISP-DM?",
+          "options": [
+            "CRISP-DM has 6 iterative phases",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "CRISP-DM has 6 iterative phases",
+          "explanation": "Covers Business Understanding, Data Understanding, Preparation, Modeling, Evaluation, and Deployment."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit I] True about Data Science Lifecycle & CRISP-DM?",
+          "options": [
+            "Data prep takes ~60-80% of effort",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "Data prep takes ~60-80% of effort",
+          "explanation": "Data prep takes ~60-80% of effort"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit I Fill] Complete: Deployment _____ models in production",
+          "answer": "serves",
+          "explanation": "Deployment serves models in production"
+        },
+        {
+          "type": "short",
+          "question": "[Unit I Short] Summarize Data Science Lifecycle & CRISP-DM in 1-2 sentences.",
+          "answer": "Covers Business Understanding, Data Understanding, Preparation, Modeling, Evaluation, and Deployment.",
+          "keywords": [
+            "data",
+            "science",
+            "lifecycle"
+          ],
+          "explanation": "Covers Business Understanding, Data Understanding, Preparation, Modeling, Evaluation, and Deployment."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit I] Best description of Types of Data & Datafication?",
+          "options": [
+            "Structured fits SQL schemas",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "Structured fits SQL schemas",
+          "explanation": "Structured (tables), Semi-structured (JSON/XML), and Unstructured (text/images). Datafication turns actions into data."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit I] True about Types of Data & Datafication?",
+          "options": [
+            "Semi-structured uses tags/keys",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "Semi-structured uses tags/keys",
+          "explanation": "Semi-structured uses tags/keys"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit I Fill] Complete: Unstructured _____ fixed schema",
+          "answer": "lacks",
+          "explanation": "Unstructured lacks fixed schema"
+        },
+        {
+          "type": "short",
+          "question": "[Unit I Short] Summarize Types of Data & Datafication in 1-2 sentences.",
+          "answer": "Structured (tables), Semi-structured (JSON/XML), and Unstructured (text/images). Datafication turns actions into data.",
+          "keywords": [
+            "types",
+            "data",
+            "datafication"
+          ],
+          "explanation": "Structured (tables), Semi-structured (JSON/XML), and Unstructured (text/images). Datafication turns actions into data."
+        }
+      ],
+      "syllabus": "Introduction to Data Science: Evolution of Data Science - Data Science Life Cycle - Role of Data Scientist - Stages in a Data Science Project - Applications of Data Science in various fields - Data Security Issues."
+    },
+    "Unit II": {
+      "kind": "Theory",
+      "title": "Unit II: Data Pre-processing & Ethics",
+      "topics": [
+        {
+          "name": "Data Cleaning & IQR Outliers",
+          "summary": "Resolves missing values, duplicates, and noise. IQR flags points outside [Q1-1.5*IQR, Q3+1.5*IQR].",
+          "key_points": [
+            "Impute nulls with mean/median",
+            "drop_duplicates() removes exact repeats",
+            "IQR resists extreme skew"
+          ],
+          "code_example": "import numpy as np\nx=np.array([10,12,14,15,95]); q1,q3=np.percentile(x,[25,75])\nprint(q3+1.5*(q3-q1))"
+        },
+        {
+          "name": "Integration, Reduction & Discretization",
+          "summary": "Integration merges sources; PCA reduces dimensions; pd.cut() bins continuous values into intervals.",
+          "key_points": [
+            "Schema integration resolves conflicts",
+            "PCA finds orthogonal components",
+            "pd.cut() performs equal-width binning"
+          ],
+          "code_example": "import pandas as pd\nprint(pd.cut(pd.Series([15,35,70]),bins=[0,18,60,100],labels=[\"Y\",\"A\",\"S\"]))"
+        },
+        {
+          "name": "Data Ethics, Privacy & Bias",
+          "summary": "Protects PII via masking/anonymization, audits algorithmic fairness, and complies with GDPR/DPDP.",
+          "key_points": [
+            "PII includes names, Aadhaar, emails",
+            "Sampling bias skews subgroup predictions",
+            "Differential privacy adds calibrated noise"
+          ],
+          "code_example": "e=\"student@anurag.edu.in\"\nprint(e[0]+\"***@\"+e.split(\"@\")[1])"
+        }
+      ],
+      "sample_questions": [
+        "Explain Data Cleaning & IQR Outliers in Unit II.",
+        "Key takeaways of Data Cleaning & IQR Outliers?",
+        "Explain Integration, Reduction & Discretization in Unit II.",
+        "Key takeaways of Integration, Reduction & Discretization?",
+        "Explain Data Ethics, Privacy & Bias in Unit II.",
+        "Key takeaways of Data Ethics, Privacy & Bias?"
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Unit II] Best description of Data Cleaning & IQR Outliers?",
+          "options": [
+            "Impute nulls with mean/median",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "Impute nulls with mean/median",
+          "explanation": "Resolves missing values, duplicates, and noise. IQR flags points outside [Q1-1.5*IQR, Q3+1.5*IQR]."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit II] True about Data Cleaning & IQR Outliers?",
+          "options": [
+            "drop_duplicates() removes exact repeats",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "drop_duplicates() removes exact repeats",
+          "explanation": "drop_duplicates() removes exact repeats"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit II Fill] Complete: IQR _____ extreme skew",
+          "answer": "resists",
+          "explanation": "IQR resists extreme skew"
+        },
+        {
+          "type": "short",
+          "question": "[Unit II Short] Summarize Data Cleaning & IQR Outliers in 1-2 sentences.",
+          "answer": "Resolves missing values, duplicates, and noise. IQR flags points outside [Q1-1.5*IQR, Q3+1.5*IQR].",
+          "keywords": [
+            "data",
+            "cleaning",
+            "outliers"
+          ],
+          "explanation": "Resolves missing values, duplicates, and noise. IQR flags points outside [Q1-1.5*IQR, Q3+1.5*IQR]."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit II] Best description of Integration, Reduction & Discretization?",
+          "options": [
+            "Schema integration resolves conflicts",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "Schema integration resolves conflicts",
+          "explanation": "Integration merges sources; PCA reduces dimensions; pd.cut() bins continuous values into intervals."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit II] True about Integration, Reduction & Discretization?",
+          "options": [
+            "PCA finds orthogonal components",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "PCA finds orthogonal components",
+          "explanation": "PCA finds orthogonal components"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit II Fill] Complete: pd.cut() _____ equal-width binning",
+          "answer": "performs",
+          "explanation": "pd.cut() performs equal-width binning"
+        },
+        {
+          "type": "short",
+          "question": "[Unit II Short] Summarize Integration, Reduction & Discretization in 1-2 sentences.",
+          "answer": "Integration merges sources; PCA reduces dimensions; pd.cut() bins continuous values into intervals.",
+          "keywords": [
+            "integration",
+            "reduction",
+            "discretization"
+          ],
+          "explanation": "Integration merges sources; PCA reduces dimensions; pd.cut() bins continuous values into intervals."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit II] Best description of Data Ethics, Privacy & Bias?",
+          "options": [
+            "PII includes names, Aadhaar, emails",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "PII includes names, Aadhaar, emails",
+          "explanation": "Protects PII via masking/anonymization, audits algorithmic fairness, and complies with GDPR/DPDP."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit II] True about Data Ethics, Privacy & Bias?",
+          "options": [
+            "Sampling bias skews subgroup predictions",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "Sampling bias skews subgroup predictions",
+          "explanation": "Sampling bias skews subgroup predictions"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit II Fill] Complete: Differential _____ adds calibrated noise",
+          "answer": "privacy",
+          "explanation": "Differential privacy adds calibrated noise"
+        },
+        {
+          "type": "short",
+          "question": "[Unit II Short] Summarize Data Ethics, Privacy & Bias in 1-2 sentences.",
+          "answer": "Protects PII via masking/anonymization, audits algorithmic fairness, and complies with GDPR/DPDP.",
+          "keywords": [
+            "data",
+            "ethics",
+            "privacy"
+          ],
+          "explanation": "Protects PII via masking/anonymization, audits algorithmic fairness, and complies with GDPR/DPDP."
+        }
+      ],
+      "syllabus": "Need of Data Pre-processing - Pre-processing of data and data collection - Data Pre-Processing Overview - Data Cleaning - Data Integration and Transformation - Data Reduction - Data Discretization - Data Storage and management - Ethical considerations in data collection."
+    },
+    "Unit III": {
+      "kind": "Theory",
+      "title": "Unit III: Data Wrangling with Pandas",
+      "topics": [
+        {
+          "name": "Series & DataFrame Architecture",
+          "summary": "Series is 1D labeled array; DataFrame is 2D table of aligned Series sharing an Index.",
+          "key_points": [
+            "Built on NumPy for vectorization",
+            "Heterogeneous column dtypes",
+            "Explicit index labels speed lookups"
+          ],
+          "code_example": "import pandas as pd\ndf=pd.DataFrame({\"N\":[\"A\",\"B\"],\"G\":[8.5,9.1]})\nprint(df.dtypes)"
+        },
+        {
+          "name": "Indexing (.loc vs .iloc) & Alignment",
+          "summary": ".loc uses inclusive labels; .iloc uses exclusive integer positions. Arithmetic aligns on index labels.",
+          "key_points": [
+            "df.loc[\"a\":\"c\"] includes c",
+            "df.iloc[0:2] excludes index 2",
+            "Mismatched labels produce NaN"
+          ],
+          "code_example": "import pandas as pd\nprint(pd.Series([1,2],index=[\"a\",\"b\"])+pd.Series([3,4],index=[\"b\",\"c\"]))"
+        },
+        {
+          "name": "Missing Data & Nullable Dtypes",
+          "summary": "Uses np.nan or pd.NA. Nullable Int64 keeps integer dtype with missing values.",
+          "key_points": [
+            "isna() detects missing entries",
+            "int64 upcasts to float64 with NaN",
+            "Int64 holds pd.NA natively"
+          ],
+          "code_example": "import pandas as pd\ns=pd.Series([1,pd.NA,3],dtype=\"Int64\")\nprint(s.fillna(0).tolist())"
+        }
+      ],
+      "sample_questions": [
+        "Explain Series & DataFrame Architecture in Unit III.",
+        "Key takeaways of Series & DataFrame Architecture?",
+        "Explain Indexing (.loc vs .iloc) & Alignment in Unit III.",
+        "Key takeaways of Indexing (.loc vs .iloc) & Alignment?",
+        "Explain Missing Data & Nullable Dtypes in Unit III.",
+        "Key takeaways of Missing Data & Nullable Dtypes?"
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Unit III] Best description of Series & DataFrame Architecture?",
+          "options": [
+            "Built on NumPy for vectorization",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "Built on NumPy for vectorization",
+          "explanation": "Series is 1D labeled array; DataFrame is 2D table of aligned Series sharing an Index."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit III] True about Series & DataFrame Architecture?",
+          "options": [
+            "Heterogeneous column dtypes",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "Heterogeneous column dtypes",
+          "explanation": "Heterogeneous column dtypes"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit III Fill] Complete: Explicit _____ labels speed lookups",
+          "answer": "index",
+          "explanation": "Explicit index labels speed lookups"
+        },
+        {
+          "type": "short",
+          "question": "[Unit III Short] Summarize Series & DataFrame Architecture in 1-2 sentences.",
+          "answer": "Series is 1D labeled array; DataFrame is 2D table of aligned Series sharing an Index.",
+          "keywords": [
+            "series",
+            "dataframe",
+            "architecture"
+          ],
+          "explanation": "Series is 1D labeled array; DataFrame is 2D table of aligned Series sharing an Index."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit III] Best description of Indexing (.loc vs .iloc) & Alignment?",
+          "options": [
+            "df.loc[\"a\":\"c\"] includes c",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "df.loc[\"a\":\"c\"] includes c",
+          "explanation": ".loc uses inclusive labels; .iloc uses exclusive integer positions. Arithmetic aligns on index labels."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit III] True about Indexing (.loc vs .iloc) & Alignment?",
+          "options": [
+            "df.iloc[0:2] excludes index 2",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "df.iloc[0:2] excludes index 2",
+          "explanation": "df.iloc[0:2] excludes index 2"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit III Fill] Complete: Mismatched _____ produce NaN",
+          "answer": "labels",
+          "explanation": "Mismatched labels produce NaN"
+        },
+        {
+          "type": "short",
+          "question": "[Unit III Short] Summarize Indexing (.loc vs .iloc) & Alignment in 1-2 sentences.",
+          "answer": ".loc uses inclusive labels; .iloc uses exclusive integer positions. Arithmetic aligns on index labels.",
+          "keywords": [
+            "indexing",
+            "loc",
+            "iloc"
+          ],
+          "explanation": ".loc uses inclusive labels; .iloc uses exclusive integer positions. Arithmetic aligns on index labels."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit III] Best description of Missing Data & Nullable Dtypes?",
+          "options": [
+            "isna() detects missing entries",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "isna() detects missing entries",
+          "explanation": "Uses np.nan or pd.NA. Nullable Int64 keeps integer dtype with missing values."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit III] True about Missing Data & Nullable Dtypes?",
+          "options": [
+            "int64 upcasts to float64 with NaN",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "int64 upcasts to float64 with NaN",
+          "explanation": "int64 upcasts to float64 with NaN"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit III Fill] Complete: Int64 _____ pd.NA natively",
+          "answer": "holds",
+          "explanation": "Int64 holds pd.NA natively"
+        },
+        {
+          "type": "short",
+          "question": "[Unit III Short] Summarize Missing Data & Nullable Dtypes in 1-2 sentences.",
+          "answer": "Uses np.nan or pd.NA. Nullable Int64 keeps integer dtype with missing values.",
+          "keywords": [
+            "missing",
+            "data",
+            "nullable"
+          ],
+          "explanation": "Uses np.nan or pd.NA. Nullable Int64 keeps integer dtype with missing values."
+        }
+      ],
+      "syllabus": "Data Manipulation - Introduction to Pandas Objects, Pandas Data Frame Object, The Pandas Index Object. Data Indexing and Selection, Data selection in Series, Data Selection in DataFrames. Operating on Data in Pandas - Index Preservation, Index Alignment. Handling Missing Data, Missing Data in Pandas, Pandas Nullable Dtypes, Operating on Null values."
+    },
+    "Unit IV": {
+      "kind": "Theory",
+      "title": "Unit IV: Model Selection & Evaluation",
+      "topics": [
+        {
+          "name": "Splits, Cross-Validation & Bootstrap",
+          "summary": "Time-based splits prevent future leakage; K-Fold averages across K folds; Bootstrap samples with replacement.",
+          "key_points": [
+            "Time split keeps chronological order",
+            "K-Fold reduces split variance",
+            "Bootstrap draws ~63.2% unique rows"
+          ],
+          "code_example": "from sklearn.model_selection import KFold\nprint(KFold(5).get_n_splits())"
+        },
+        {
+          "name": "Information Criteria (AIC, BIC, MDL)",
+          "summary": "Balances goodness-of-fit against parameter count to prevent overfitting.",
+          "key_points": [
+            "Lower AIC/BIC means better trade-off",
+            "BIC penalizes complexity harder than AIC",
+            "MDL minimizes total code length"
+          ],
+          "code_example": "import numpy as np\nprint(round(100*np.log(0.25)+6,2))"
+        },
+        {
+          "name": "Classification & Regression Metrics",
+          "summary": "Confusion Matrix, Precision, Recall, F1, AUC for classification; MSE, RMSE, R2 for regression.",
+          "key_points": [
+            "Precision=TP/(TP+FP); Recall=TP/(TP+FN)",
+            "F1 is harmonic mean of P and R",
+            "RMSE shares target variable units"
+          ],
+          "code_example": "tp,fp,fn=40,10,5; p=tp/(tp+fp); r=tp/(tp+fn)\nprint(round(2*p*r/(p+r),3))"
+        }
+      ],
+      "sample_questions": [
+        "Explain Splits, Cross-Validation & Bootstrap in Unit IV.",
+        "Key takeaways of Splits, Cross-Validation & Bootstrap?",
+        "Explain Information Criteria (AIC, BIC, MDL) in Unit IV.",
+        "Key takeaways of Information Criteria (AIC, BIC, MDL)?",
+        "Explain Classification & Regression Metrics in Unit IV.",
+        "Key takeaways of Classification & Regression Metrics?"
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Unit IV] Best description of Splits, Cross-Validation & Bootstrap?",
+          "options": [
+            "Time split keeps chronological order",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "Time split keeps chronological order",
+          "explanation": "Time-based splits prevent future leakage; K-Fold averages across K folds; Bootstrap samples with replacement."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit IV] True about Splits, Cross-Validation & Bootstrap?",
+          "options": [
+            "K-Fold reduces split variance",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "K-Fold reduces split variance",
+          "explanation": "K-Fold reduces split variance"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit IV Fill] Complete: Bootstrap _____ ~63.2% unique rows",
+          "answer": "draws",
+          "explanation": "Bootstrap draws ~63.2% unique rows"
+        },
+        {
+          "type": "short",
+          "question": "[Unit IV Short] Summarize Splits, Cross-Validation & Bootstrap in 1-2 sentences.",
+          "answer": "Time-based splits prevent future leakage; K-Fold averages across K folds; Bootstrap samples with replacement.",
+          "keywords": [
+            "splits",
+            "cross-validation",
+            "bootstrap"
+          ],
+          "explanation": "Time-based splits prevent future leakage; K-Fold averages across K folds; Bootstrap samples with replacement."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit IV] Best description of Information Criteria (AIC, BIC, MDL)?",
+          "options": [
+            "Lower AIC/BIC means better trade-off",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "Lower AIC/BIC means better trade-off",
+          "explanation": "Balances goodness-of-fit against parameter count to prevent overfitting."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit IV] True about Information Criteria (AIC, BIC, MDL)?",
+          "options": [
+            "BIC penalizes complexity harder than AIC",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "BIC penalizes complexity harder than AIC",
+          "explanation": "BIC penalizes complexity harder than AIC"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit IV Fill] Complete: MDL _____ total code length",
+          "answer": "minimizes",
+          "explanation": "MDL minimizes total code length"
+        },
+        {
+          "type": "short",
+          "question": "[Unit IV Short] Summarize Information Criteria (AIC, BIC, MDL) in 1-2 sentences.",
+          "answer": "Balances goodness-of-fit against parameter count to prevent overfitting.",
+          "keywords": [
+            "information",
+            "criteria",
+            "aic"
+          ],
+          "explanation": "Balances goodness-of-fit against parameter count to prevent overfitting."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit IV] Best description of Classification & Regression Metrics?",
+          "options": [
+            "Precision=TP/(TP+FP); Recall=TP/(TP+FN)",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "Precision=TP/(TP+FP); Recall=TP/(TP+FN)",
+          "explanation": "Confusion Matrix, Precision, Recall, F1, AUC for classification; MSE, RMSE, R2 for regression."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit IV] True about Classification & Regression Metrics?",
+          "options": [
+            "F1 is harmonic mean of P and R",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "F1 is harmonic mean of P and R",
+          "explanation": "F1 is harmonic mean of P and R"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit IV Fill] Complete: RMSE _____ target variable units",
+          "answer": "shares",
+          "explanation": "RMSE shares target variable units"
+        },
+        {
+          "type": "short",
+          "question": "[Unit IV Short] Summarize Classification & Regression Metrics in 1-2 sentences.",
+          "answer": "Confusion Matrix, Precision, Recall, F1, AUC for classification; MSE, RMSE, R2 for regression.",
+          "keywords": [
+            "classification",
+            "regression",
+            "metrics"
+          ],
+          "explanation": "Confusion Matrix, Precision, Recall, F1, AUC for classification; MSE, RMSE, R2 for regression."
+        }
+      ],
+      "syllabus": "Model Selection: What is a model - what is Model Selection - Need for Model Selection - process of model selection - Techniques of Model selection: Time-Based Split - Cross Validation - Bootstrap, Akaike Information Criterion (AIC) - Bayesian Information Criterion (BIC) - Minimum Description Length (MDL). Evaluation metrics: what are evaluation metrics - Why is it Important - Types of Evaluation Metrics - Confusion matrix - accuracy - precision - recall - F1-score - AUC - Mean Squared Error (MSE) - Root Mean Squared Error (RMSE) - R-Squared error."
+    },
+    "Unit V": {
+      "kind": "Theory",
+      "title": "Unit V: Data Visualization Principles",
+      "topics": [
+        {
+          "name": "1D & 2D Plots (Box, Waterfall, Area, KDE)",
+          "summary": "1D shows distributions (Hist, Box, KDE); 2D shows relationships/deltas (Scatter, Area, Waterfall).",
+          "key_points": [
+            "Box plot shows median, IQR, outliers",
+            "Waterfall shows cumulative +/- deltas",
+            "KDE estimates smooth density"
+          ],
+          "code_example": "d=[12,15,14,19,22,35]\nprint(sorted(d)[len(d)//2])"
+        },
+        {
+          "name": "Multivariate Plots (Heat Map, Tree Map, Subplots)",
+          "summary": "Heat maps color-code matrices; Tree maps show hierarchy; Subplots build multi-panel grids.",
+          "key_points": [
+            "Heatmaps reveal feature correlation",
+            "plt.subplots(r,c) creates grids",
+            "Treemaps size rectangles by value"
+          ],
+          "code_example": "import matplotlib.pyplot as plt\nf,ax=plt.subplots(1,2); print(len(ax))"
+        },
+        {
+          "name": "Matplotlib vs Seaborn Aesthetics",
+          "summary": "Matplotlib gives low-level control; Seaborn provides high-level statistical plots with DataFrame support.",
+          "key_points": [
+            "Seaborn accepts DataFrames directly",
+            "sns.heatmap(annot=True) labels cells",
+            "plt.tight_layout() fixes overlap"
+          ],
+          "code_example": "import seaborn as sns\nprint(sns.__name__)"
+        }
+      ],
+      "sample_questions": [
+        "Explain 1D & 2D Plots (Box, Waterfall, Area, KDE) in Unit V.",
+        "Key takeaways of 1D & 2D Plots (Box, Waterfall, Area, KDE)?",
+        "Explain Multivariate Plots (Heat Map, Tree Map, Subplots) in Unit V.",
+        "Key takeaways of Multivariate Plots (Heat Map, Tree Map, Subplots)?",
+        "Explain Matplotlib vs Seaborn Aesthetics in Unit V.",
+        "Key takeaways of Matplotlib vs Seaborn Aesthetics?"
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Unit V] Best description of 1D & 2D Plots (Box, Waterfall, Area, KDE)?",
+          "options": [
+            "Box plot shows median, IQR, outliers",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "Box plot shows median, IQR, outliers",
+          "explanation": "1D shows distributions (Hist, Box, KDE); 2D shows relationships/deltas (Scatter, Area, Waterfall)."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit V] True about 1D & 2D Plots (Box, Waterfall, Area, KDE)?",
+          "options": [
+            "Waterfall shows cumulative +/- deltas",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "Waterfall shows cumulative +/- deltas",
+          "explanation": "Waterfall shows cumulative +/- deltas"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit V Fill] Complete: KDE _____ smooth density",
+          "answer": "estimates",
+          "explanation": "KDE estimates smooth density"
+        },
+        {
+          "type": "short",
+          "question": "[Unit V Short] Summarize 1D & 2D Plots (Box, Waterfall, Area, KDE) in 1-2 sentences.",
+          "answer": "1D shows distributions (Hist, Box, KDE); 2D shows relationships/deltas (Scatter, Area, Waterfall).",
+          "keywords": [
+            "plots",
+            "box",
+            "waterfall"
+          ],
+          "explanation": "1D shows distributions (Hist, Box, KDE); 2D shows relationships/deltas (Scatter, Area, Waterfall)."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit V] Best description of Multivariate Plots (Heat Map, Tree Map, Subplots)?",
+          "options": [
+            "Heatmaps reveal feature correlation",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "Heatmaps reveal feature correlation",
+          "explanation": "Heat maps color-code matrices; Tree maps show hierarchy; Subplots build multi-panel grids."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit V] True about Multivariate Plots (Heat Map, Tree Map, Subplots)?",
+          "options": [
+            "plt.subplots(r,c) creates grids",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "plt.subplots(r,c) creates grids",
+          "explanation": "plt.subplots(r,c) creates grids"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit V Fill] Complete: Treemaps _____ rectangles by value",
+          "answer": "size",
+          "explanation": "Treemaps size rectangles by value"
+        },
+        {
+          "type": "short",
+          "question": "[Unit V Short] Summarize Multivariate Plots (Heat Map, Tree Map, Subplots) in 1-2 sentences.",
+          "answer": "Heat maps color-code matrices; Tree maps show hierarchy; Subplots build multi-panel grids.",
+          "keywords": [
+            "multivariate",
+            "plots",
+            "heat"
+          ],
+          "explanation": "Heat maps color-code matrices; Tree maps show hierarchy; Subplots build multi-panel grids."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit V] Best description of Matplotlib vs Seaborn Aesthetics?",
+          "options": [
+            "Seaborn accepts DataFrames directly",
+            "Used only for BIOS setup",
+            "Replaces SQL permanently",
+            "Skips validation"
+          ],
+          "answer": "Seaborn accepts DataFrames directly",
+          "explanation": "Matplotlib gives low-level control; Seaborn provides high-level statistical plots with DataFrame support."
+        },
+        {
+          "type": "mcq",
+          "question": "[Unit V] True about Matplotlib vs Seaborn Aesthetics?",
+          "options": [
+            "sns.heatmap(annot=True) labels cells",
+            "Needs zero domain context",
+            "Ignores all dtypes",
+            "Only for 1D audio"
+          ],
+          "answer": "sns.heatmap(annot=True) labels cells",
+          "explanation": "sns.heatmap(annot=True) labels cells"
+        },
+        {
+          "type": "fill",
+          "question": "[Unit V Fill] Complete: plt.tight_layout() _____ overlap",
+          "answer": "fixes",
+          "explanation": "plt.tight_layout() fixes overlap"
+        },
+        {
+          "type": "short",
+          "question": "[Unit V Short] Summarize Matplotlib vs Seaborn Aesthetics in 1-2 sentences.",
+          "answer": "Matplotlib gives low-level control; Seaborn provides high-level statistical plots with DataFrame support.",
+          "keywords": [
+            "matplotlib",
+            "seaborn",
+            "aesthetics"
+          ],
+          "explanation": "Matplotlib gives low-level control; Seaborn provides high-level statistical plots with DataFrame support."
+        }
+      ],
+      "syllabus": "Data Visualization: One dimensional (Pie Chart, Bar Chart) - Two-dimensional (Histogram, Line plot, Scatter Plot), Heat Map, Box and Whisker Plot, Waterfall Chart, Area Chart, Sub Plots - Matplotlib, Seaborn Styles, Box plot - Density Plot - Tree map."
+    },
+    "Lab-Week 1": {
+      "kind": "Lab",
+      "title": "Lab-Week 1: NumPy Arrays, Indexing & Reshaping",
+      "topics": [
+        {
+          "name": "NumPy Arrays, Indexing & Reshaping",
+          "summary": "Creates a 3x4 NumPy matrix from 1..12 and slices rows 1..2 with every 2nd column.",
+          "key_points": [
+            "NumPy Arrays, Indexing & Reshaping",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import numpy as np\na = np.arange(1, 13).reshape(3, 4)\nprint(a[1:, ::2])"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for NumPy Arrays, Indexing & Reshaping (Lab-Week 1).",
+        "Explain NumPy Arrays, Indexing & Reshaping in Lab-Week 1."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 1] What does this Python snippet do?\n```python\nimport numpy as np\na = np.arange(1, 13).reshape(3, 4)\nprint(a[1:, ::2])\n```",
+          "options": [
+            "Creates a 3x4 NumPy matrix from 1..12 and slices rows 1..2 with every 2nd column.",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Creates a 3x4 NumPy matrix from 1..12 and slices rows 1..2 with every 2nd column.",
+          "explanation": "Creates a 3x4 NumPy matrix from 1..12 and slices rows 1..2 with every 2nd column."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 1] Which Python stack is used in NumPy Arrays, Indexing & Reshaping?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "NumPy Arrays, Indexing & Reshaping"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 1 Code Fill] Complete line 1: import _____",
+          "answer": "numpy as np",
+          "explanation": "import numpy as np"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 1 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 1 Code Explain] Briefly explain what the Lab-Week 1 code accomplishes.",
+          "answer": "Creates a 3x4 NumPy matrix from 1..12 and slices rows 1..2 with every 2nd column.",
+          "keywords": [
+            "numpy",
+            "arrays",
+            "indexing"
+          ],
+          "explanation": "Creates a 3x4 NumPy matrix from 1..12 and slices rows 1..2 with every 2nd column."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 1] Why inspect intermediate outputs in NumPy Arrays, Indexing & Reshaping?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 1] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 1 Topic Fill] In the lab syllabus, Lab-Week 1 covers _____.",
+          "answer": "NumPy Arrays, Indexing & Reshaping",
+          "explanation": "NumPy Arrays, Indexing & Reshaping"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 1 Code Import] Write the first import line used in Lab-Week 1.",
+          "answer": "import numpy as np",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import numpy as np"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 1] How do we ensure reproducible Python experiments in NumPy Arrays, Indexing & Reshaping?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "1. Download, install and explore the features of NumPy, SciPy, Jupyter, Statsmodels and Pandas packages. 2. Working with Numpy arrays."
+    },
+    "Lab-Week 2": {
+      "kind": "Lab",
+      "title": "Lab-Week 2: NumPy Stats, Broadcasting & Linear Algebra",
+      "topics": [
+        {
+          "name": "NumPy Stats, Broadcasting & Linear Algebra",
+          "summary": "Solves linear system Ax = b using np.linalg.solve.",
+          "key_points": [
+            "NumPy Stats, Broadcasting & Linear Algebra",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import numpy as np\nA = np.array([[2, 1], [1, 3]]); b = np.array([5, 10])\nprint(np.round(np.linalg.solve(A, b), 2))"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for NumPy Stats, Broadcasting & Linear Algebra (Lab-Week 2).",
+        "Explain NumPy Stats, Broadcasting & Linear Algebra in Lab-Week 2."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 2] What does this Python snippet do?\n```python\nimport numpy as np\nA = np.array([[2, 1], [1, 3]]); b = np.array([5, 10])\nprint(np.round(np.linalg.solve(A, b), 2))\n```",
+          "options": [
+            "Solves linear system Ax = b using np.linalg.solve.",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Solves linear system Ax = b using np.linalg.solve.",
+          "explanation": "Solves linear system Ax = b using np.linalg.solve."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 2] Which Python stack is used in NumPy Stats, Broadcasting & Linear Algebra?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "NumPy Stats, Broadcasting & Linear Algebra"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 2 Code Fill] Complete line 1: import _____",
+          "answer": "numpy as np",
+          "explanation": "import numpy as np"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 2 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 2 Code Explain] Briefly explain what the Lab-Week 2 code accomplishes.",
+          "answer": "Solves linear system Ax = b using np.linalg.solve.",
+          "keywords": [
+            "numpy",
+            "stats",
+            "broadcasting"
+          ],
+          "explanation": "Solves linear system Ax = b using np.linalg.solve."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 2] Why inspect intermediate outputs in NumPy Stats, Broadcasting & Linear Algebra?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 2] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 2 Topic Fill] In the lab syllabus, Lab-Week 2 covers _____.",
+          "answer": "NumPy Stats, Broadcasting & Linear Algebra",
+          "explanation": "NumPy Stats, Broadcasting & Linear Algebra"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 2 Code Import] Write the first import line used in Lab-Week 2.",
+          "answer": "import numpy as np",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import numpy as np"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 2] How do we ensure reproducible Python experiments in NumPy Stats, Broadcasting & Linear Algebra?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "2. Statistical operations, broadcasting (Scalar and array) and linear algebra (Matrix multiplication, determinant, inverse, eigen values)."
+    },
+    "Lab-Week 3": {
+      "kind": "Lab",
+      "title": "Lab-Week 3: Pandas Series & DataFrame Creation",
+      "topics": [
+        {
+          "name": "Pandas Series & DataFrame Creation",
+          "summary": "Creates a DataFrame from a dictionary and adds a Grade column.",
+          "key_points": [
+            "Pandas Series & DataFrame Creation",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"Roll\":[101,102], \"Marks\":[85,92]})\ndf[\"Grade\"] = [\"A\", \"O\"]; print(df)"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for Pandas Series & DataFrame Creation (Lab-Week 3).",
+        "Explain Pandas Series & DataFrame Creation in Lab-Week 3."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 3] What does this Python snippet do?\n```python\nimport pandas as pd\ndf = pd.DataFrame({\"Roll\":[101,102], \"Marks\":[85,92]})\ndf[\"Grade\"] = [\"A\", \"O\"]; print(df)\n```",
+          "options": [
+            "Creates a DataFrame from a dictionary and adds a Grade column.",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Creates a DataFrame from a dictionary and adds a Grade column.",
+          "explanation": "Creates a DataFrame from a dictionary and adds a Grade column."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 3] Which Python stack is used in Pandas Series & DataFrame Creation?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "Pandas Series & DataFrame Creation"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 3 Code Fill] Complete line 1: import _____",
+          "answer": "pandas as pd",
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 3 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 3 Code Explain] Briefly explain what the Lab-Week 3 code accomplishes.",
+          "answer": "Creates a DataFrame from a dictionary and adds a Grade column.",
+          "keywords": [
+            "pandas",
+            "series",
+            "dataframe"
+          ],
+          "explanation": "Creates a DataFrame from a dictionary and adds a Grade column."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 3] Why inspect intermediate outputs in Pandas Series & DataFrame Creation?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 3] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 3 Topic Fill] In the lab syllabus, Lab-Week 3 covers _____.",
+          "answer": "Pandas Series & DataFrame Creation",
+          "explanation": "Pandas Series & DataFrame Creation"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 3 Code Import] Write the first import line used in Lab-Week 3.",
+          "answer": "import pandas as pd",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 3] How do we ensure reproducible Python experiments in Pandas Series & DataFrame Creation?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "3. Working with Pandas data frames."
+    },
+    "Lab-Week 4": {
+      "kind": "Lab",
+      "title": "Lab-Week 4: Data Loading (CSV, Excel, JSON, HTML)",
+      "topics": [
+        {
+          "name": "Data Loading (CSV, Excel, JSON, HTML)",
+          "summary": "Loads semi-structured JSON data into Pandas and inspects schema with .info().",
+          "key_points": [
+            "Data Loading (CSV, Excel, JSON, HTML)",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import pandas as pd\ndf = pd.read_json(\"[{\\\"id\\\":1,\\\"score\\\":90}]\")\nprint(df.info())"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for Data Loading (CSV, Excel, JSON, HTML) (Lab-Week 4).",
+        "Explain Data Loading (CSV, Excel, JSON, HTML) in Lab-Week 4."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 4] What does this Python snippet do?\n```python\nimport pandas as pd\ndf = pd.read_json(\"[{\\\"id\\\":1,\\\"score\\\":90}]\")\nprint(df.info())\n```",
+          "options": [
+            "Loads semi-structured JSON data into Pandas and inspects schema with .info().",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Loads semi-structured JSON data into Pandas and inspects schema with .info().",
+          "explanation": "Loads semi-structured JSON data into Pandas and inspects schema with .info()."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 4] Which Python stack is used in Data Loading (CSV, Excel, JSON, HTML)?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "Data Loading (CSV, Excel, JSON, HTML)"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 4 Code Fill] Complete line 1: import _____",
+          "answer": "pandas as pd",
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 4 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 4 Code Explain] Briefly explain what the Lab-Week 4 code accomplishes.",
+          "answer": "Loads semi-structured JSON data into Pandas and inspects schema with .info().",
+          "keywords": [
+            "data",
+            "loading",
+            "csv"
+          ],
+          "explanation": "Loads semi-structured JSON data into Pandas and inspects schema with .info()."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 4] Why inspect intermediate outputs in Data Loading (CSV, Excel, JSON, HTML)?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 4] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 4 Topic Fill] In the lab syllabus, Lab-Week 4 covers _____.",
+          "answer": "Data Loading (CSV, Excel, JSON, HTML)",
+          "explanation": "Data Loading (CSV, Excel, JSON, HTML)"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 4 Code Import] Write the first import line used in Lab-Week 4.",
+          "answer": "import pandas as pd",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 4] How do we ensure reproducible Python experiments in Data Loading (CSV, Excel, JSON, HTML)?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "4. Data loading, Storage and File formats: a) Reading data from text files, Excel, and the web and exploring various commands for data analysis."
+    },
+    "Lab-Week 5": {
+      "kind": "Lab",
+      "title": "Lab-Week 5: Data Cleaning, Duplicates & IQR Outliers",
+      "topics": [
+        {
+          "name": "Data Cleaning, Duplicates & IQR Outliers",
+          "summary": "Filters extreme outliers outside [Q1 - 1.5*IQR, Q3 + 1.5*IQR].",
+          "key_points": [
+            "Data Cleaning, Duplicates & IQR Outliers",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import pandas as pd\ns = pd.Series([10, 12, 13, 14, 15, 100])\nq1, q3 = s.quantile([0.25, 0.75]); iqr = q3 - q1\nprint(s[(s >= q1 - 1.5*iqr) & (s <= q3 + 1.5*iqr)].tolist())"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for Data Cleaning, Duplicates & IQR Outliers (Lab-Week 5).",
+        "Explain Data Cleaning, Duplicates & IQR Outliers in Lab-Week 5."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 5] What does this Python snippet do?\n```python\nimport pandas as pd\ns = pd.Series([10, 12, 13, 14, 15, 100])\nq1, q3 = s.quantile([0.25, 0.75]); iqr = q3 - q1\nprint(s[(s >= q1 - 1.5*iqr) & (s <= q3 + 1.5*iqr)].tolist())\n```",
+          "options": [
+            "Filters extreme outliers outside [Q1 - 1.5*IQR, Q3 + 1.5*IQR].",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Filters extreme outliers outside [Q1 - 1.5*IQR, Q3 + 1.5*IQR].",
+          "explanation": "Filters extreme outliers outside [Q1 - 1.5*IQR, Q3 + 1.5*IQR]."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 5] Which Python stack is used in Data Cleaning, Duplicates & IQR Outliers?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "Data Cleaning, Duplicates & IQR Outliers"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 5 Code Fill] Complete line 1: import _____",
+          "answer": "pandas as pd",
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 5 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 5 Code Explain] Briefly explain what the Lab-Week 5 code accomplishes.",
+          "answer": "Filters extreme outliers outside [Q1 - 1.5*IQR, Q3 + 1.5*IQR].",
+          "keywords": [
+            "data",
+            "cleaning",
+            "duplicates"
+          ],
+          "explanation": "Filters extreme outliers outside [Q1 - 1.5*IQR, Q3 + 1.5*IQR]."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 5] Why inspect intermediate outputs in Data Cleaning, Duplicates & IQR Outliers?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 5] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 5 Topic Fill] In the lab syllabus, Lab-Week 5 covers _____.",
+          "answer": "Data Cleaning, Duplicates & IQR Outliers",
+          "explanation": "Data Cleaning, Duplicates & IQR Outliers"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 5 Code Import] Write the first import line used in Lab-Week 5.",
+          "answer": "import pandas as pd",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 5] How do we ensure reproducible Python experiments in Data Cleaning, Duplicates & IQR Outliers?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "5. Data Pre-Processing: Cleaning Techniques."
+    },
+    "Lab-Week 6": {
+      "kind": "Lab",
+      "title": "Lab-Week 6: Data Integration (merge, join, concat)",
+      "topics": [
+        {
+          "name": "Data Integration (merge, join, concat)",
+          "summary": "Performs an inner join on key column id using pd.merge().",
+          "key_points": [
+            "Data Integration (merge, join, concat)",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import pandas as pd\nd1 = pd.DataFrame({\"id\":[1,2], \"name\":[\"A\",\"B\"]})\nd2 = pd.DataFrame({\"id\":[1,2], \"marks\":[88,94]})\nprint(pd.merge(d1, d2, on=\"id\", how=\"inner\"))"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for Data Integration (merge, join, concat) (Lab-Week 6).",
+        "Explain Data Integration (merge, join, concat) in Lab-Week 6."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 6] What does this Python snippet do?\n```python\nimport pandas as pd\nd1 = pd.DataFrame({\"id\":[1,2], \"name\":[\"A\",\"B\"]})\nd2 = pd.DataFrame({\"id\":[1,2], \"marks\":[88,94]})\nprint(pd.merge(d1, d2, on=\"id\", how=\"inner\"))\n```",
+          "options": [
+            "Performs an inner join on key column id using pd.merge().",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Performs an inner join on key column id using pd.merge().",
+          "explanation": "Performs an inner join on key column id using pd.merge()."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 6] Which Python stack is used in Data Integration (merge, join, concat)?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "Data Integration (merge, join, concat)"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 6 Code Fill] Complete line 1: import _____",
+          "answer": "pandas as pd",
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 6 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 6 Code Explain] Briefly explain what the Lab-Week 6 code accomplishes.",
+          "answer": "Performs an inner join on key column id using pd.merge().",
+          "keywords": [
+            "data",
+            "integration",
+            "merge"
+          ],
+          "explanation": "Performs an inner join on key column id using pd.merge()."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 6] Why inspect intermediate outputs in Data Integration (merge, join, concat)?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 6] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 6 Topic Fill] In the lab syllabus, Lab-Week 6 covers _____.",
+          "answer": "Data Integration (merge, join, concat)",
+          "explanation": "Data Integration (merge, join, concat)"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 6 Code Import] Write the first import line used in Lab-Week 6.",
+          "answer": "import pandas as pd",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 6] How do we ensure reproducible Python experiments in Data Integration (merge, join, concat)?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "6. Data Integration Techniques."
+    },
+    "Lab-Week 7": {
+      "kind": "Lab",
+      "title": "Lab-Week 7: Feature Scaling & One-Hot Encoding",
+      "topics": [
+        {
+          "name": "Feature Scaling & One-Hot Encoding",
+          "summary": "Applies Z-score scaling and one-hot encodes categorical columns.",
+          "key_points": [
+            "Feature Scaling & One-Hot Encoding",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import pandas as pd\nfrom sklearn.preprocessing import StandardScaler\ndf = pd.DataFrame({\"dept\":[\"CSE\",\"ECE\"], \"sal\":[50000,60000]})\ndf[\"z\"] = StandardScaler().fit_transform(df[[\"sal\"]])\nprint(pd.get_dummies(df, columns=[\"dept\"]))"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for Feature Scaling & One-Hot Encoding (Lab-Week 7).",
+        "Explain Feature Scaling & One-Hot Encoding in Lab-Week 7."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 7] What does this Python snippet do?\n```python\nimport pandas as pd\nfrom sklearn.preprocessing import StandardScaler\ndf = pd.DataFrame({\"dept\":[\"CSE\",\"ECE\"], \"sal\":[50000,60000]})\ndf[\"z\"] = StandardScaler().fit_transform(df[[\"sal\"]])\nprint(pd.get_dummies(df, columns=[\"dept\"]))\n```",
+          "options": [
+            "Applies Z-score scaling and one-hot encodes categorical columns.",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Applies Z-score scaling and one-hot encodes categorical columns.",
+          "explanation": "Applies Z-score scaling and one-hot encodes categorical columns."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 7] Which Python stack is used in Feature Scaling & One-Hot Encoding?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "Feature Scaling & One-Hot Encoding"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 7 Code Fill] Complete line 1: import _____",
+          "answer": "pandas as pd",
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 7 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 7 Code Explain] Briefly explain what the Lab-Week 7 code accomplishes.",
+          "answer": "Applies Z-score scaling and one-hot encodes categorical columns.",
+          "keywords": [
+            "feature",
+            "scaling",
+            "one-hot"
+          ],
+          "explanation": "Applies Z-score scaling and one-hot encodes categorical columns."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 7] Why inspect intermediate outputs in Feature Scaling & One-Hot Encoding?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 7] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 7 Topic Fill] In the lab syllabus, Lab-Week 7 covers _____.",
+          "answer": "Feature Scaling & One-Hot Encoding",
+          "explanation": "Feature Scaling & One-Hot Encoding"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 7 Code Import] Write the first import line used in Lab-Week 7.",
+          "answer": "import pandas as pd",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 7] How do we ensure reproducible Python experiments in Feature Scaling & One-Hot Encoding?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "7. Data Transformation techniques."
+    },
+    "Lab-Week 8": {
+      "kind": "Lab",
+      "title": "Lab-Week 8: Skill Test-1 End-to-End Wrangling Pipeline",
+      "topics": [
+        {
+          "name": "Skill Test-1 End-to-End Wrangling Pipeline",
+          "summary": "Combines deduplication and min-max scaling in one pipeline.",
+          "key_points": [
+            "Skill Test-1 End-to-End Wrangling Pipeline",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"x\":[1,2,2,100], \"y\":[10,20,20,30]}).drop_duplicates()\ndf[\"xn\"] = (df[\"x\"]-df[\"x\"].min())/(df[\"x\"].max()-df[\"x\"].min())\nprint(df)"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for Skill Test-1 End-to-End Wrangling Pipeline (Lab-Week 8).",
+        "Explain Skill Test-1 End-to-End Wrangling Pipeline in Lab-Week 8."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 8] What does this Python snippet do?\n```python\nimport pandas as pd\ndf = pd.DataFrame({\"x\":[1,2,2,100], \"y\":[10,20,20,30]}).drop_duplicates()\ndf[\"xn\"] = (df[\"x\"]-df[\"x\"].min())/(df[\"x\"].max()-df[\"x\"].min())\nprint(df)\n```",
+          "options": [
+            "Combines deduplication and min-max scaling in one pipeline.",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Combines deduplication and min-max scaling in one pipeline.",
+          "explanation": "Combines deduplication and min-max scaling in one pipeline."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 8] Which Python stack is used in Skill Test-1 End-to-End Wrangling Pipeline?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "Skill Test-1 End-to-End Wrangling Pipeline"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 8 Code Fill] Complete line 1: import _____",
+          "answer": "pandas as pd",
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 8 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 8 Code Explain] Briefly explain what the Lab-Week 8 code accomplishes.",
+          "answer": "Combines deduplication and min-max scaling in one pipeline.",
+          "keywords": [
+            "skill",
+            "test-1",
+            "end-to-end"
+          ],
+          "explanation": "Combines deduplication and min-max scaling in one pipeline."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 8] Why inspect intermediate outputs in Skill Test-1 End-to-End Wrangling Pipeline?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 8] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 8 Topic Fill] In the lab syllabus, Lab-Week 8 covers _____.",
+          "answer": "Skill Test-1 End-to-End Wrangling Pipeline",
+          "explanation": "Skill Test-1 End-to-End Wrangling Pipeline"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 8 Code Import] Write the first import line used in Lab-Week 8.",
+          "answer": "import pandas as pd",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 8] How do we ensure reproducible Python experiments in Skill Test-1 End-to-End Wrangling Pipeline?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "8. Skill Test-1."
+    },
+    "Lab-Week 9": {
+      "kind": "Lab",
+      "title": "Lab-Week 9: MultiIndex & Hierarchical Indexing (.loc/.iloc)",
+      "topics": [
+        {
+          "name": "MultiIndex & Hierarchical Indexing (.loc/.iloc)",
+          "summary": "Constructs a MultiIndex Series and slices outer level CSE.",
+          "key_points": [
+            "MultiIndex & Hierarchical Indexing (.loc/.iloc)",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import pandas as pd\nidx = pd.MultiIndex.from_tuples([(\"CSE\",1),(\"CSE\",2),(\"AIML\",1)], names=[\"Dept\",\"Sem\"])\ns = pd.Series([85, 88, 91], index=idx)\nprint(s.loc[\"CSE\"])"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for MultiIndex & Hierarchical Indexing (.loc/.iloc) (Lab-Week 9).",
+        "Explain MultiIndex & Hierarchical Indexing (.loc/.iloc) in Lab-Week 9."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 9] What does this Python snippet do?\n```python\nimport pandas as pd\nidx = pd.MultiIndex.from_tuples([(\"CSE\",1),(\"CSE\",2),(\"AIML\",1)], names=[\"Dept\",\"Sem\"])\ns = pd.Series([85, 88, 91], index=idx)\nprint(s.loc[\"CSE\"])\n```",
+          "options": [
+            "Constructs a MultiIndex Series and slices outer level CSE.",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Constructs a MultiIndex Series and slices outer level CSE.",
+          "explanation": "Constructs a MultiIndex Series and slices outer level CSE."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 9] Which Python stack is used in MultiIndex & Hierarchical Indexing (.loc/.iloc)?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "MultiIndex & Hierarchical Indexing (.loc/.iloc)"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 9 Code Fill] Complete line 1: import _____",
+          "answer": "pandas as pd",
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 9 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 9 Code Explain] Briefly explain what the Lab-Week 9 code accomplishes.",
+          "answer": "Constructs a MultiIndex Series and slices outer level CSE.",
+          "keywords": [
+            "multiindex",
+            "hierarchical",
+            "indexing"
+          ],
+          "explanation": "Constructs a MultiIndex Series and slices outer level CSE."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 9] Why inspect intermediate outputs in MultiIndex & Hierarchical Indexing (.loc/.iloc)?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 9] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 9 Topic Fill] In the lab syllabus, Lab-Week 9 covers _____.",
+          "answer": "MultiIndex & Hierarchical Indexing (.loc/.iloc)",
+          "explanation": "MultiIndex & Hierarchical Indexing (.loc/.iloc)"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 9 Code Import] Write the first import line used in Lab-Week 9.",
+          "answer": "import pandas as pd",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 9] How do we ensure reproducible Python experiments in MultiIndex & Hierarchical Indexing (.loc/.iloc)?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "9. Data Manipulation and Indexing Techniques using pandas."
+    },
+    "Lab-Week 10": {
+      "kind": "Lab",
+      "title": "Lab-Week 10: Missing Data (isna, fillna, interpolate, dropna)",
+      "topics": [
+        {
+          "name": "Missing Data (isna, fillna, interpolate, dropna)",
+          "summary": "Fills missing numeric gaps linearly using .interpolate().",
+          "key_points": [
+            "Missing Data (isna, fillna, interpolate, dropna)",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import pandas as pd\ns = pd.Series([10.0, None, 30.0, None, 50.0])\nprint(s.interpolate().tolist())"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for Missing Data (isna, fillna, interpolate, dropna) (Lab-Week 10).",
+        "Explain Missing Data (isna, fillna, interpolate, dropna) in Lab-Week 10."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 10] What does this Python snippet do?\n```python\nimport pandas as pd\ns = pd.Series([10.0, None, 30.0, None, 50.0])\nprint(s.interpolate().tolist())\n```",
+          "options": [
+            "Fills missing numeric gaps linearly using .interpolate().",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Fills missing numeric gaps linearly using .interpolate().",
+          "explanation": "Fills missing numeric gaps linearly using .interpolate()."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 10] Which Python stack is used in Missing Data (isna, fillna, interpolate, dropna)?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "Missing Data (isna, fillna, interpolate, dropna)"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 10 Code Fill] Complete line 1: import _____",
+          "answer": "pandas as pd",
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 10 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 10 Code Explain] Briefly explain what the Lab-Week 10 code accomplishes.",
+          "answer": "Fills missing numeric gaps linearly using .interpolate().",
+          "keywords": [
+            "missing",
+            "data",
+            "isna"
+          ],
+          "explanation": "Fills missing numeric gaps linearly using .interpolate()."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 10] Why inspect intermediate outputs in Missing Data (isna, fillna, interpolate, dropna)?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 10] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 10 Topic Fill] In the lab syllabus, Lab-Week 10 covers _____.",
+          "answer": "Missing Data (isna, fillna, interpolate, dropna)",
+          "explanation": "Missing Data (isna, fillna, interpolate, dropna)"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 10 Code Import] Write the first import line used in Lab-Week 10.",
+          "answer": "import pandas as pd",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 10] How do we ensure reproducible Python experiments in Missing Data (isna, fillna, interpolate, dropna)?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "10. Missing Data Management techniques using Pandas."
+    },
+    "Lab-Week 11": {
+      "kind": "Lab",
+      "title": "Lab-Week 11: Box Plots, Pivot Tables & Heat Maps",
+      "topics": [
+        {
+          "name": "Box Plots, Pivot Tables & Heat Maps",
+          "summary": "Reshapes long data into a 2D summary matrix using pivot_table().",
+          "key_points": [
+            "Box Plots, Pivot Tables & Heat Maps",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"Dept\":[\"CSE\",\"CSE\",\"AIML\"], \"Sem\":[1,2,1], \"Pass\":[92,95,90]})\nprint(df.pivot_table(index=\"Dept\", columns=\"Sem\", values=\"Pass\", fill_value=0))"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for Box Plots, Pivot Tables & Heat Maps (Lab-Week 11).",
+        "Explain Box Plots, Pivot Tables & Heat Maps in Lab-Week 11."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 11] What does this Python snippet do?\n```python\nimport pandas as pd\ndf = pd.DataFrame({\"Dept\":[\"CSE\",\"CSE\",\"AIML\"], \"Sem\":[1,2,1], \"Pass\":[92,95,90]})\nprint(df.pivot_table(index=\"Dept\", columns=\"Sem\", values=\"Pass\", fill_value=0))\n```",
+          "options": [
+            "Reshapes long data into a 2D summary matrix using pivot_table().",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Reshapes long data into a 2D summary matrix using pivot_table().",
+          "explanation": "Reshapes long data into a 2D summary matrix using pivot_table()."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 11] Which Python stack is used in Box Plots, Pivot Tables & Heat Maps?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "Box Plots, Pivot Tables & Heat Maps"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 11 Code Fill] Complete line 1: import _____",
+          "answer": "pandas as pd",
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 11 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 11 Code Explain] Briefly explain what the Lab-Week 11 code accomplishes.",
+          "answer": "Reshapes long data into a 2D summary matrix using pivot_table().",
+          "keywords": [
+            "plots",
+            "pivot",
+            "tables"
+          ],
+          "explanation": "Reshapes long data into a 2D summary matrix using pivot_table()."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 11] Why inspect intermediate outputs in Box Plots, Pivot Tables & Heat Maps?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 11] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 11 Topic Fill] In the lab syllabus, Lab-Week 11 covers _____.",
+          "answer": "Box Plots, Pivot Tables & Heat Maps",
+          "explanation": "Box Plots, Pivot Tables & Heat Maps"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 11 Code Import] Write the first import line used in Lab-Week 11.",
+          "answer": "import pandas as pd",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import pandas as pd"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 11] How do we ensure reproducible Python experiments in Box Plots, Pivot Tables & Heat Maps?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "11. Apply and explore plotting functions: a. Box plot, b. Pivot Tables, c. Heat Maps."
+    },
+    "Lab-Week 12": {
+      "kind": "Lab",
+      "title": "Lab-Week 12: Distributions, KDE Density, Scatter & Histograms",
+      "topics": [
+        {
+          "name": "Distributions, KDE Density, Scatter & Histograms",
+          "summary": "Generates a normal distribution for histogram and KDE density plots.",
+          "key_points": [
+            "Distributions, KDE Density, Scatter & Histograms",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import numpy as np\nd = np.random.normal(50, 10, 1000)\nprint(round(d.mean(), 1), round(d.std(), 1))"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for Distributions, KDE Density, Scatter & Histograms (Lab-Week 12).",
+        "Explain Distributions, KDE Density, Scatter & Histograms in Lab-Week 12."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 12] What does this Python snippet do?\n```python\nimport numpy as np\nd = np.random.normal(50, 10, 1000)\nprint(round(d.mean(), 1), round(d.std(), 1))\n```",
+          "options": [
+            "Generates a normal distribution for histogram and KDE density plots.",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Generates a normal distribution for histogram and KDE density plots.",
+          "explanation": "Generates a normal distribution for histogram and KDE density plots."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 12] Which Python stack is used in Distributions, KDE Density, Scatter & Histograms?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "Distributions, KDE Density, Scatter & Histograms"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 12 Code Fill] Complete line 1: import _____",
+          "answer": "numpy as np",
+          "explanation": "import numpy as np"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 12 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 12 Code Explain] Briefly explain what the Lab-Week 12 code accomplishes.",
+          "answer": "Generates a normal distribution for histogram and KDE density plots.",
+          "keywords": [
+            "distributions",
+            "density",
+            "scatter"
+          ],
+          "explanation": "Generates a normal distribution for histogram and KDE density plots."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 12] Why inspect intermediate outputs in Distributions, KDE Density, Scatter & Histograms?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 12] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 12 Topic Fill] In the lab syllabus, Lab-Week 12 covers _____.",
+          "answer": "Distributions, KDE Density, Scatter & Histograms",
+          "explanation": "Distributions, KDE Density, Scatter & Histograms"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 12 Code Import] Write the first import line used in Lab-Week 12.",
+          "answer": "import numpy as np",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import numpy as np"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 12] How do we ensure reproducible Python experiments in Distributions, KDE Density, Scatter & Histograms?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "12. Data Visualization using: a. Normal curves, b. Density and contour plots, c. Correlation and scatter plots, d. Histograms."
+    },
+    "Lab-Week 13": {
+      "kind": "Lab",
+      "title": "Lab-Week 13: Case Study: OLS Regression on Iris Dataset",
+      "topics": [
+        {
+          "name": "Case Study: OLS Regression on Iris Dataset",
+          "summary": "Fits an Ordinary Least Squares (OLS) regression model on Iris.",
+          "key_points": [
+            "Case Study: OLS Regression on Iris Dataset",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "import statsmodels.formula.api as smf\nfrom sklearn.datasets import load_iris\nir = load_iris(as_frame=True).frame\nir.columns = [c.replace(\" (cm)\",\"\").replace(\" \",\"_\") for c in ir.columns]\nm = smf.ols(\"petal_length ~ sepal_length\", data=ir).fit()\nprint(round(m.rsquared, 3))"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for Case Study: OLS Regression on Iris Dataset (Lab-Week 13).",
+        "Explain Case Study: OLS Regression on Iris Dataset in Lab-Week 13."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 13] What does this Python snippet do?\n```python\nimport statsmodels.formula.api as smf\nfrom sklearn.datasets import load_iris\nir = load_iris(as_frame=True).frame\nir.columns = [c.replace(\" (cm)\",\"\").replace(\" \",\"_\") for c in ir.columns]\nm = smf.ols(\"petal_length ~ sepal_length\", data=ir).fit()\nprint(round(m.rsquared, 3))\n```",
+          "options": [
+            "Fits an Ordinary Least Squares (OLS) regression model on Iris.",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Fits an Ordinary Least Squares (OLS) regression model on Iris.",
+          "explanation": "Fits an Ordinary Least Squares (OLS) regression model on Iris."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 13] Which Python stack is used in Case Study: OLS Regression on Iris Dataset?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "Case Study: OLS Regression on Iris Dataset"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 13 Code Fill] Complete line 1: import _____",
+          "answer": "statsmodels.formula.api as smf",
+          "explanation": "import statsmodels.formula.api as smf"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 13 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 13 Code Explain] Briefly explain what the Lab-Week 13 code accomplishes.",
+          "answer": "Fits an Ordinary Least Squares (OLS) regression model on Iris.",
+          "keywords": [
+            "case",
+            "study:",
+            "regression"
+          ],
+          "explanation": "Fits an Ordinary Least Squares (OLS) regression model on Iris."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 13] Why inspect intermediate outputs in Case Study: OLS Regression on Iris Dataset?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 13] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 13 Topic Fill] In the lab syllabus, Lab-Week 13 covers _____.",
+          "answer": "Case Study: OLS Regression on Iris Dataset",
+          "explanation": "Case Study: OLS Regression on Iris Dataset"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 13 Code Import] Write the first import line used in Lab-Week 13.",
+          "answer": "import statsmodels.formula.api as smf",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "import statsmodels.formula.api as smf"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 13] How do we ensure reproducible Python experiments in Case Study: OLS Regression on Iris Dataset?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "14. Implementation of a Case-Study: Numpy, Scipy, Matplotlib, Pandas, statsmodels, seaborn, plotly, bokeh. Note: Example datasets such as UCI, Iris, Pima Indians Diabetes, etc."
+    },
+    "Lab-Week 14": {
+      "kind": "Lab",
+      "title": "Lab-Week 14: Skill Test-2 Correlation Matrix & Regplot",
+      "topics": [
+        {
+          "name": "Skill Test-2 Correlation Matrix & Regplot",
+          "summary": "Computes pairwise Pearson correlation matrix across Iris features.",
+          "key_points": [
+            "Skill Test-2 Correlation Matrix & Regplot",
+            "Verify shapes & dtypes",
+            "Execute step-by-step"
+          ],
+          "code_example": "from sklearn.datasets import load_iris\ndf = load_iris(as_frame=True).frame\nprint(df.iloc[:, :4].corr().round(2))"
+        }
+      ],
+      "sample_questions": [
+        "Show Python code for Skill Test-2 Correlation Matrix & Regplot (Lab-Week 14).",
+        "Explain Skill Test-2 Correlation Matrix & Regplot in Lab-Week 14."
+      ],
+      "quiz_bank": [
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 14] What does this Python snippet do?\n```python\nfrom sklearn.datasets import load_iris\ndf = load_iris(as_frame=True).frame\nprint(df.iloc[:, :4].corr().round(2))\n```",
+          "options": [
+            "Computes pairwise Pearson correlation matrix across Iris features.",
+            "Trains a ResNet50 CNN on GPU",
+            "Starts a Django web server",
+            "Compiles C++ CUDA kernels"
+          ],
+          "answer": "Computes pairwise Pearson correlation matrix across Iris features.",
+          "explanation": "Computes pairwise Pearson correlation matrix across Iris features."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 14] Which Python stack is used in Skill Test-2 Correlation Matrix & Regplot?",
+          "options": [
+            "NumPy / Pandas / Scikit-Learn / Statsmodels",
+            "PyGame",
+            "Tkinter",
+            "Turtle"
+          ],
+          "answer": "NumPy / Pandas / Scikit-Learn / Statsmodels",
+          "explanation": "Skill Test-2 Correlation Matrix & Regplot"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 14 Code Fill] Complete line 1: from _____",
+          "answer": "sklearn.datasets import load_iris",
+          "explanation": "from sklearn.datasets import load_iris"
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 14 Syntax] Which built-in Python function prints output here?",
+          "answer": "print",
+          "explanation": "print() displays output."
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 14 Code Explain] Briefly explain what the Lab-Week 14 code accomplishes.",
+          "answer": "Computes pairwise Pearson correlation matrix across Iris features.",
+          "keywords": [
+            "skill",
+            "test-2",
+            "correlation"
+          ],
+          "explanation": "Computes pairwise Pearson correlation matrix across Iris features."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 14] Why inspect intermediate outputs in Skill Test-2 Correlation Matrix & Regplot?",
+          "options": [
+            "Verify shapes, dtypes, and transformations",
+            "Speed up CPU clock",
+            "Bypass syntax checks",
+            "Format hard drive"
+          ],
+          "answer": "Verify shapes, dtypes, and transformations",
+          "explanation": "Prevents silent shape/dtype bugs."
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 14] What error occurs if a referenced DataFrame column is missing?",
+          "options": [
+            "KeyError",
+            "ZeroDivisionError",
+            "ImportError",
+            "MemoryError"
+          ],
+          "answer": "KeyError",
+          "explanation": "Missing column keys raise KeyError."
+        },
+        {
+          "type": "fill",
+          "question": "[Lab-Week 14 Topic Fill] In the lab syllabus, Lab-Week 14 covers _____.",
+          "answer": "Skill Test-2 Correlation Matrix & Regplot",
+          "explanation": "Skill Test-2 Correlation Matrix & Regplot"
+        },
+        {
+          "type": "short",
+          "question": "[Lab-Week 14 Code Import] Write the first import line used in Lab-Week 14.",
+          "answer": "from sklearn.datasets import load_iris",
+          "keywords": [
+            "import"
+          ],
+          "explanation": "from sklearn.datasets import load_iris"
+        },
+        {
+          "type": "mcq",
+          "question": "[Lab-Week 14] How do we ensure reproducible Python experiments in Skill Test-2 Correlation Matrix & Regplot?",
+          "options": [
+            "Fix random seeds and document package versions",
+            "Edit screenshots manually",
+            "Delete comments",
+            "Use unsorted random paths"
+          ],
+          "answer": "Fix random seeds and document package versions",
+          "explanation": "Fixed seeds guarantee reproducibility."
+        }
+      ],
+      "syllabus": "Skill Test 2."
+    }
+  }
+}
