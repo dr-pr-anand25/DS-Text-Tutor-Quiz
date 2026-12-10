@@ -1092,15 +1092,36 @@
       "title": "Lab-Week 1: NumPy Arrays, Indexing & Reshaping",
       "topics": [
         {
-          "name": "NumPy Arrays, Indexing & Reshaping",
-          "summary": "Creates a 3x4 NumPy matrix from 1..12 and slices rows 1..2 with every 2nd column.",
+          "name": "1. Install & explore NumPy, SciPy, Jupyter, Statsmodels & Pandas",
+          "summary": "Verifies installation and inspects versions of core Python scientific computing libraries.",
           "key_points": [
-            "NumPy Arrays, Indexing & Reshaping",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "Run pip install numpy scipy pandas statsmodels jupyter",
+            "Check __version__ before running experiments"
           ],
-          "code_example": "import numpy as np\na = np.arange(1, 13).reshape(3, 4)\nprint(a[1:, ::2])",
-          "code_lines": []
+          "example_text": "Checking installed versions of NumPy, Pandas, and SciPy.",
+          "code_example": "import numpy as np\nimport pandas as pd\nimport scipy\nprint('NumPy:', np.__version__, '| Pandas:', pd.__version__, '| SciPy:', scipy.__version__)",
+          "code_lines": [
+            "Imports NumPy for fast numerical arrays.",
+            "Imports Pandas for tabular DataFrame manipulation.",
+            "Imports SciPy for scientific and statistical routines.",
+            "Prints the installed version numbers of all three libraries."
+          ]
+        },
+        {
+          "name": "2. Working with NumPy arrays",
+          "summary": "Creates multi-dimensional NumPy ndarrays, reshapes dimensions, and slices rows and columns.",
+          "key_points": [
+            "np.arange() generates evenly spaced values",
+            ".reshape(rows, cols) changes matrix dimensions without copying data"
+          ],
+          "example_text": "Creating a 3x4 matrix from 1 to 12 and slicing alternate columns.",
+          "code_example": "import numpy as np\narr = np.arange(1, 13).reshape(3, 4)\nsub = arr[1:, ::2]\nprint(sub)",
+          "code_lines": [
+            "Imports the NumPy numerical library.",
+            "Creates numbers 1 to 12 and reshapes them into a 3-row by 4-column matrix.",
+            "Slices rows from index 1 onward and selects every 2nd column.",
+            "Prints the resulting 2x2 sliced sub-array."
+          ]
         }
       ],
       "sample_questions": [
@@ -1214,15 +1235,53 @@
       "title": "Lab-Week 2: NumPy Stats, Broadcasting & Linear Algebra",
       "topics": [
         {
-          "name": "NumPy Stats, Broadcasting & Linear Algebra",
-          "summary": "Solves linear system Ax = b using np.linalg.solve.",
+          "name": "a. Statistical operations",
+          "summary": "Computes summary statistics including mean, median, standard deviation, and quartiles on arrays.",
           "key_points": [
-            "NumPy Stats, Broadcasting & Linear Algebra",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "np.mean() and np.median() measure central tendency",
+            "np.std() and np.percentile() measure spread"
           ],
-          "code_example": "import numpy as np\nA = np.array([[2, 1], [1, 3]]); b = np.array([5, 10])\nprint(np.round(np.linalg.solve(A, b), 2))",
-          "code_lines": []
+          "example_text": "Calculating average, standard deviation, and 75th percentile of exam scores.",
+          "code_example": "import numpy as np\nscores = np.array([65, 72, 78, 85, 92, 98])\nprint('Mean:', round(np.mean(scores), 2), 'Std:', round(np.std(scores), 2))\nprint('75th Percentile:', np.percentile(scores, 75))",
+          "code_lines": [
+            "Imports NumPy.",
+            "Creates a 1D NumPy array of six student scores.",
+            "Computes and prints the arithmetic mean and standard deviation.",
+            "Calculates the 75th percentile (upper quartile Q3)."
+          ]
+        },
+        {
+          "name": "b. Broadcasting (Scalar and array)",
+          "summary": "Automatically expands smaller scalars or 1D arrays to match larger 2D matrix shapes during arithmetic.",
+          "key_points": [
+            "Scalar broadcasting applies one number to every element",
+            "Array broadcasting aligns trailing dimensions automatically"
+          ],
+          "example_text": "Adding grace marks to a 2x2 internal marks matrix using scalar and array broadcasting.",
+          "code_example": "import numpy as np\nmarks = np.array([[40, 45], [38, 42]])\nbonus = np.array([2, 3])\nprint(marks + bonus)",
+          "code_lines": [
+            "Imports NumPy.",
+            "Creates a 2x2 matrix of student marks across two subjects.",
+            "Defines a 1D bonus array of +2 for Subject 1 and +3 for Subject 2.",
+            "Broadcasts the 1D bonus vector across both student rows and prints updated marks."
+          ]
+        },
+        {
+          "name": "c. Linear algebra (Matrix multiplication, determinant, inverse, eigen values)",
+          "summary": "Performs matrix multiplication, determinant, matrix inverse, and eigenvalue decomposition via numpy.linalg.",
+          "key_points": [
+            "@ operator performs matrix multiplication",
+            "np.linalg.det(), inv(), and eigvals() solve core linear algebra tasks"
+          ],
+          "example_text": "Computing matrix product, determinant, inverse, and eigenvalues of a 2x2 matrix.",
+          "code_example": "import numpy as np\nA = np.array([[4, 2], [1, 3]])\nprint('Det:', round(np.linalg.det(A), 2))\nprint('Inverse:\n', np.linalg.inv(A))\nprint('Eigenvalues:', np.linalg.eigvals(A))",
+          "code_lines": [
+            "Imports NumPy.",
+            "Defines a 2x2 invertible square matrix A.",
+            "Calculates and prints the determinant of A (4*3 - 2*1 = 10.0).",
+            "Computes and prints the inverse matrix A^-1.",
+            "Finds and prints the eigenvalues of A (5.0 and 2.0)."
+          ]
         }
       ],
       "sample_questions": [
@@ -1336,15 +1395,20 @@
       "title": "Lab-Week 3: Pandas Series & DataFrame Creation",
       "topics": [
         {
-          "name": "Pandas Series & DataFrame Creation",
-          "summary": "Creates a DataFrame from a dictionary and adds a Grade column.",
+          "name": "Working with Pandas DataFrames",
+          "summary": "Builds labeled 2D Pandas DataFrames, filters rows with conditions, and adds derived columns.",
           "key_points": [
-            "Pandas Series & DataFrame Creation",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "pd.DataFrame() creates tables from dictionaries",
+            "Boolean indexing filters rows cleanly"
           ],
-          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"Roll\":[101,102], \"Marks\":[85,92]})\ndf[\"Grade\"] = [\"A\", \"O\"]; print(df)",
-          "code_lines": []
+          "example_text": "Creating a student DataFrame, adding a Pass status column, and filtering high scorers.",
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({'Roll':, 'Marks': [35, 82, 91]})\ndf['Status'] = ['Pass' if m >= 40 else 'Fail' for m in df['Marks']]\nprint(df[df['Marks'] >= 40])",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a 3-row DataFrame with Roll numbers and Marks.",
+            "Adds a new Status column labeling each student Pass or Fail.",
+            "Filters and prints only the students who scored 40 or above."
+          ]
         }
       ],
       "sample_questions": [
@@ -1458,15 +1522,52 @@
       "title": "Lab-Week 4: Data Loading (CSV, Excel, JSON, HTML)",
       "topics": [
         {
-          "name": "Data Loading (CSV, Excel, JSON, HTML)",
-          "summary": "Loads semi-structured JSON data into Pandas and inspects schema with .info().",
+          "name": "a. Reading data from text and CSV files",
+          "summary": "Loads comma-separated and delimited text files into Pandas using pd.read_csv().",
           "key_points": [
-            "Data Loading (CSV, Excel, JSON, HTML)",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "pd.read_csv() parses headers and infers column types automatically",
+            "sep parameter handles custom delimiters like tabs or pipes"
           ],
-          "code_example": "import pandas as pd\ndf = pd.read_json(\"[{\\\"id\\\":1,\\\"score\\\":90}]\")\nprint(df.info())",
-          "code_lines": []
+          "example_text": "Reading a CSV text stream into a Pandas DataFrame.",
+          "code_example": "import io, pandas as pd\ncsv_text = 'ID,Dept,CGPA\\n1,CSE,8.9\\n2,AIML,9.2'\ndf = pd.read_csv(io.StringIO(csv_text))\nprint(df)",
+          "code_lines": [
+            "Imports io and Pandas.",
+            "Simulates raw CSV file text with headers and two rows.",
+            "Parses the CSV text into a structured DataFrame using pd.read_csv().",
+            "Prints the loaded DataFrame."
+          ]
+        },
+        {
+          "name": "b. Reading data from Excel and JSON formats",
+          "summary": "Ingests structured Excel sheets and semi-structured JSON records into Pandas.",
+          "key_points": [
+            "pd.read_excel() reads .xlsx workbooks",
+            "pd.read_json() converts JSON arrays into tabular rows"
+          ],
+          "example_text": "Parsing JSON student records into a DataFrame.",
+          "code_example": "import pandas as pd\njson_str = '[{\"Name\": \"Anu\", \"Score\": 88}, {\"Name\": \"Ravi\", \"Score\": 94}]'\ndf = pd.read_json(json_str)\nprint(df)",
+          "code_lines": [
+            "Imports Pandas.",
+            "Defines a JSON array string containing two student records.",
+            "Loads the JSON data into a tabular DataFrame via pd.read_json().",
+            "Prints the DataFrame."
+          ]
+        },
+        {
+          "name": "c. Reading data from the web & exploring commands",
+          "summary": "Extracts HTML tables from web pages and audits structure using .info(), .describe(), and .shape.",
+          "key_points": [
+            "pd.read_html() scrapes <table> tags directly into DataFrames",
+            ".info() and .describe() summarize types and statistics"
+          ],
+          "example_text": "Inspecting dataset dimensions, data types, and summary statistics.",
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({'Age':, 'Marks': [75, 85, 95]})\nprint('Shape:', df.shape)\nprint(df.describe())",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a sample DataFrame to inspect.",
+            "Prints the row and column count tuple using .shape.",
+            "Outputs count, mean, std, min, quartiles, and max via .describe()."
+          ]
         }
       ],
       "sample_questions": [
@@ -1580,15 +1681,55 @@
       "title": "Lab-Week 5: Data Cleaning, Duplicates & Interquartile Range (IQR) Outliers",
       "topics": [
         {
-          "name": "Data Cleaning, Duplicates & Interquartile Range (IQR) Outliers",
-          "summary": "Filters extreme outliers outside [Q1 - 1.5*Interquartile Range (IQR), Q3 + 1.5*IQR].",
+          "name": "a. Handling Duplicate Records",
+          "summary": "Identifies and removes repeated rows to prevent biased statistics and model overfitting.",
           "key_points": [
-            "Data Cleaning, Duplicates & Interquartile Range (IQR) Outliers",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "df.duplicated() flags duplicate rows as True",
+            "df.drop_duplicates() keeps only unique entries"
           ],
-          "code_example": "import pandas as pd\ns = pd.Series([10, 12, 13, 14, 15, 100])\nq1, q3 = s.quantile([0.25, 0.75]); iqr = q3 - q1\nprint(s[(s >= q1 - 1.5*iqr) & (s <= q3 + 1.5*iqr)].tolist())",
-          "code_lines": []
+          "example_text": "Removing duplicate student registration entries.",
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({'ID':, 'Name': ['A', 'B', 'B', 'C']})\nclean_df = df.drop_duplicates()\nprint(clean_df)",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a DataFrame containing a repeated row for ID 2.",
+            "Removes exact duplicate rows using drop_duplicates().",
+            "Prints the deduplicated DataFrame."
+          ]
+        },
+        {
+          "name": "b. Outlier Detection & Removal (IQR Method)",
+          "summary": "Uses the Interquartile Range (IQR = Q3 - Q1) to filter extreme values outside [Q1 - 1.5*IQR, Q3 + 1.5*IQR].",
+          "key_points": [
+            "IQR is robust against extreme skew",
+            "Values beyond 1.5 * IQR fences are flagged as outliers"
+          ],
+          "example_text": "Filtering an extreme outlier (100) from a series of measurements.",
+          "code_example": "import pandas as pd\ns = pd.Series([10, 12, 13, 14, 15, 100])\nq1, q3 = s.quantile([0.25, 0.75])\niqr = q3 - q1\nfiltered = s[(s >= q1 - 1.5 * iqr) & (s <= q3 + 1.5 * iqr)]\nprint(filtered.tolist())",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a numeric Series containing extreme outlier 100.",
+            "Computes the 25th percentile (Q1) and 75th percentile (Q3).",
+            "Calculates the Interquartile Range (Q3 - Q1).",
+            "Keeps only observations inside the lower and upper IQR fences.",
+            "Prints the clean list without the outlier."
+          ]
+        },
+        {
+          "name": "c. String & Data Type Standardization",
+          "summary": "Cleans inconsistent whitespace, letter casing, and string-encoded numbers into uniform types.",
+          "key_points": [
+            ".str.strip().str.title() normalizes messy text categories",
+            "pd.to_numeric() converts string numbers into float/int"
+          ],
+          "example_text": "Standardizing inconsistent department names and string scores.",
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({'Dept': [' cse ', 'CSE', 'aiml '], 'Marks': ['80', '90', '85']})\ndf['Dept'] = df['Dept'].str.strip().str.upper()\ndf['Marks'] = pd.to_numeric(df['Marks'])\nprint(df)",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a DataFrame with messy spaces, mixed casing, and string numbers.",
+            "Trims whitespace and converts all department codes to uppercase.",
+            "Converts string marks into numeric integers.",
+            "Prints the standardized DataFrame."
+          ]
         }
       ],
       "sample_questions": [
@@ -1702,15 +1843,54 @@
       "title": "Lab-Week 6: Data Integration (merge, join, concat)",
       "topics": [
         {
-          "name": "Data Integration (merge, join, concat)",
-          "summary": "Performs an inner join on key column id using pd.merge().",
+          "name": "a. Merging DataFrames (pd.merge)",
+          "summary": "Combines two relational DataFrames horizontally on one or more shared key columns.",
           "key_points": [
-            "Data Integration (merge, join, concat)",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "how='inner' keeps matching keys; 'left' keeps all left keys",
+            "Analogous to SQL JOIN operations"
           ],
-          "code_example": "import pandas as pd\nd1 = pd.DataFrame({\"id\":[1,2], \"name\":[\"A\",\"B\"]})\nd2 = pd.DataFrame({\"id\":[1,2], \"marks\":[88,94]})\nprint(pd.merge(d1, d2, on=\"id\", how=\"inner\"))",
-          "code_lines": []
+          "example_text": "Merging student names with exam marks using student ID.",
+          "code_example": "import pandas as pd\nstudents = pd.DataFrame({'ID':, 'Name': ['Anu', 'Ravi']})\nmarks = pd.DataFrame({'ID':, 'Score': [89, 94]})\nmerged = pd.merge(students, marks, on='ID', how='inner')\nprint(merged)",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates the students profile table keyed by ID.",
+            "Creates the exam scores table keyed by ID.",
+            "Performs an inner join matching rows on the ID column.",
+            "Prints the combined table."
+          ]
+        },
+        {
+          "name": "b. Joining on Index (df.join)",
+          "summary": "Aligns and combines columns from two DataFrames that share a common row index.",
+          "key_points": [
+            "df1.join(df2) joins directly on row index labels",
+            "Cleaner syntax when tables are already indexed by key"
+          ],
+          "example_text": "Joining attendance and marks tables indexed by Roll Number.",
+          "code_example": "import pandas as pd\ndf1 = pd.DataFrame({'Att': [90, 85]}, index=['R1', 'R2'])\ndf2 = pd.DataFrame({'Marks': [88, 79]}, index=['R1', 'R2'])\nprint(df1.join(df2))",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates an attendance DataFrame indexed by Roll Number R1, R2.",
+            "Creates a marks DataFrame sharing the same Roll Number index.",
+            "Joins both tables side-by-side on their index and prints the result."
+          ]
+        },
+        {
+          "name": "c. Concatenating DataFrames (pd.concat)",
+          "summary": "Stacks multiple DataFrames vertically (axis=0) or side-by-side (axis=1).",
+          "key_points": [
+            "ignore_index=True creates a clean sequential row index",
+            "Useful for combining monthly or section-wise files"
+          ],
+          "example_text": "Stacking Section A and Section B student records vertically.",
+          "code_example": "import pandas as pd\nsec_a = pd.DataFrame({'Name': ['Anu'], 'Marks': [90]})\nsec_b = pd.DataFrame({'Name': ['Ravi'], 'Marks': [85]})\ncombined = pd.concat([sec_a, sec_b], ignore_index=True)\nprint(combined)",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates Section A DataFrame.",
+            "Creates Section B DataFrame.",
+            "Stacks both DataFrames vertically and resets row indices.",
+            "Prints the combined class DataFrame."
+          ]
         }
       ],
       "sample_questions": [
@@ -1824,15 +2004,54 @@
       "title": "Lab-Week 7: Feature Scaling & One-Hot Encoding",
       "topics": [
         {
-          "name": "Feature Scaling & One-Hot Encoding",
-          "summary": "Applies Z-score scaling and one-hot encodes categorical columns.",
+          "name": "a. Min-Max Normalization (MinMaxScaler)",
+          "summary": "Rescales numeric features into a fixed [0, 1] range using (x - min) / (max - min).",
           "key_points": [
-            "Feature Scaling & One-Hot Encoding",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "Preserves relative distances while bounding values between 0 and 1",
+            "Essential for neural networks and distance-based algorithms like KNN"
           ],
-          "code_example": "import pandas as pd\nfrom sklearn.preprocessing import StandardScaler\ndf = pd.DataFrame({\"dept\":[\"CSE\",\"ECE\"], \"sal\":[50000,60000]})\ndf[\"z\"] = StandardScaler().fit_transform(df[[\"sal\"]])\nprint(pd.get_dummies(df, columns=[\"dept\"]))",
-          "code_lines": []
+          "example_text": "Scaling exam marks [40, 70, 100] to [0.0, 0.5, 1.0].",
+          "code_example": "from sklearn.preprocessing import MinMaxScaler\nimport numpy as np\ndata = np.array([[40], [70], [100]])\nscaled = MinMaxScaler().fit_transform(data)\nprint(scaled.ravel())",
+          "code_lines": [
+            "Imports MinMaxScaler from scikit-learn.",
+            "Imports NumPy.",
+            "Creates a 2D column array of three raw values.",
+            "Fits the scaler and transforms values into [0.0, 0.5, 1.0].",
+            "Flattens and prints the normalized array."
+          ]
+        },
+        {
+          "name": "b. Z-Score Standardization (StandardScaler)",
+          "summary": "Centers numeric features to mean = 0 and scales them to unit variance (std = 1).",
+          "key_points": [
+            "Computed as z = (x - mean) / std",
+            "Handles Gaussian features cleanly without hard min/max bounds"
+          ],
+          "example_text": "Standardizing employee salaries around mean 0.",
+          "code_example": "from sklearn.preprocessing import StandardScaler\nimport numpy as np\nsal = np.array([[50000], [60000], [70000]])\nz = StandardScaler().fit_transform(sal)\nprint(z.ravel().round(2))",
+          "code_lines": [
+            "Imports StandardScaler from scikit-learn.",
+            "Imports NumPy.",
+            "Defines a 2D array of salaries.",
+            "Transforms salaries into standardized Z-scores (-1.22, 0.0, +1.22).",
+            "Prints the rounded Z-scores."
+          ]
+        },
+        {
+          "name": "c. One-Hot Encoding (pd.get_dummies)",
+          "summary": "Converts nominal text categories into binary 0/1 indicator columns for machine learning models.",
+          "key_points": [
+            "Avoids imposing false ordinal ranking on categories",
+            "pd.get_dummies() expands each unique category into its own column"
+          ],
+          "example_text": "Encoding branch names CSE and ECE into binary columns.",
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({'Branch': ['CSE', 'ECE', 'CSE'], 'Score': [88, 82, 91]})\nencoded = pd.get_dummies(df, columns=['Branch'], dtype=int)\nprint(encoded)",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a DataFrame with categorical Branch and numeric Score.",
+            "Replaces Branch with binary Branch_CSE and Branch_ECE columns.",
+            "Prints the encoded DataFrame."
+          ]
         }
       ],
       "sample_questions": [
@@ -1946,15 +2165,20 @@
       "title": "Lab-Week 8: Skill Test-1 End-to-End Wrangling Pipeline",
       "topics": [
         {
-          "name": "Skill Test-1 End-to-End Wrangling Pipeline",
-          "summary": "Combines deduplication and min-max scaling in one pipeline.",
+          "name": "Skill Test-1: End-to-End Wrangling Pipeline",
+          "summary": "Combines deduplication, missing value handling, and Min-Max scaling in a single reproducible pipeline.",
           "key_points": [
-            "Skill Test-1 End-to-End Wrangling Pipeline",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "Chains cleaning and transformation steps sequentially",
+            "Verifies clean schema and bounded feature scales"
           ],
-          "code_example": "import pandas as pd\ndf = pd.DataFrame({\"x\":[1,2,2,100], \"y\":[10,20,20,30]}).drop_duplicates()\ndf[\"xn\"] = (df[\"x\"]-df[\"x\"].min())/(df[\"x\"].max()-df[\"x\"].min())\nprint(df)",
-          "code_lines": []
+          "example_text": "Cleaning duplicate rows and normalizing feature x in one script.",
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({'x':, 'y': [1, 2, 2, 5]}).drop_duplicates()\ndf['x_norm'] = (df['x'] - df['x'].min()) / (df['x'].max() - df['x'].min())\nprint(df)",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a DataFrame and removes the duplicate row (20, 2).",
+            "Computes Min-Max normalized values for column x.",
+            "Prints the cleaned and scaled pipeline output."
+          ]
         }
       ],
       "sample_questions": [
@@ -2068,15 +2292,36 @@
       "title": "Lab-Week 9: MultiIndex & Hierarchical Indexing (.loc/.iloc)",
       "topics": [
         {
-          "name": "MultiIndex & Hierarchical Indexing (.loc/.iloc)",
-          "summary": "Constructs a MultiIndex Series and slices outer level CSE.",
+          "name": "a. MultiIndex & Hierarchical Indexing",
+          "summary": "Organizes multi-dimensional data in a Series or DataFrame using nested tuple index levels.",
           "key_points": [
-            "MultiIndex & Hierarchical Indexing (.loc/.iloc)",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "pd.MultiIndex.from_tuples() creates outer and inner index levels",
+            "Enables grouped slicing by outer category labels"
           ],
-          "code_example": "import pandas as pd\nidx = pd.MultiIndex.from_tuples([(\"CSE\",1),(\"CSE\",2),(\"AIML\",1)], names=[\"Dept\",\"Sem\"])\ns = pd.Series([85, 88, 91], index=idx)\nprint(s.loc[\"CSE\"])",
-          "code_lines": []
+          "example_text": "Indexing student pass percentages by Department and Semester.",
+          "code_example": "import pandas as pd\nidx = pd.MultiIndex.from_tuples([('CSE', 1), ('CSE', 2), ('AIML', 1)], names=['Dept', 'Sem'])\ns = pd.Series([92, 95, 94], index=idx)\nprint(s.loc['CSE'])",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a 2-level MultiIndex from (Dept, Sem) tuples.",
+            "Attaches the hierarchical index to a Series of pass percentages.",
+            "Slices and prints all semester entries under the outer 'CSE' index."
+          ]
+        },
+        {
+          "name": "b. Label (.loc) vs Integer Position (.iloc) Indexing",
+          "summary": "Selects rows and columns either by explicit label (.loc, inclusive end) or integer position (.iloc, exclusive end).",
+          "key_points": [
+            ".loc['r1':'r2'] includes 'r2'",
+            ".iloc[0:2] selects positions 0 and 1 only"
+          ],
+          "example_text": "Comparing label-based .loc and position-based .iloc selection.",
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({'Marks': [75, 88, 95]}, index=['S1', 'S2', 'S3'])\nprint('By label:', df.loc['S2', 'Marks'])\nprint('By position:', df.iloc[2, 0])",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a DataFrame with custom row labels S1, S2, S3.",
+            "Selects row 'S2' and column 'Marks' by label using .loc (88).",
+            "Selects row index 2 and column index 0 by integer position using .iloc (95)."
+          ]
         }
       ],
       "sample_questions": [
@@ -2190,15 +2435,67 @@
       "title": "Lab-Week 10: Missing Data (isna, fillna, interpolate, dropna)",
       "topics": [
         {
-          "name": "Missing Data (isna, fillna, interpolate, dropna)",
-          "summary": "Fills missing numeric gaps linearly using .interpolate().",
+          "name": "a. Detecting Missing Data (isna & notna)",
+          "summary": "Identifies null entries (None, np.nan, pd.NA) and counts missing values per column.",
           "key_points": [
-            "Missing Data (isna, fillna, interpolate, dropna)",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "df.isna() returns a boolean mask of True where values are missing",
+            "df.isna().sum() summarizes total nulls in each column"
           ],
-          "code_example": "import pandas as pd\ns = pd.Series([10.0, None, 30.0, None, 50.0])\nprint(s.interpolate().tolist())",
-          "code_lines": []
+          "example_text": "Counting missing entries across columns in a student table.",
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({'Name': ['Anu', 'Ravi', None], 'Marks': [85, None, 90]})\nprint(df.isna().sum())",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a DataFrame containing missing None entries in both columns.",
+            "Counts and prints the number of missing values in each column."
+          ]
+        },
+        {
+          "name": "b. Imputing Missing Values (fillna)",
+          "summary": "Replaces missing null entries with a constant, column mean/median, or forward/backward fill.",
+          "key_points": [
+            "s.fillna(value) substitutes a fixed value or statistic",
+            "Median imputation resists distortion from outliers"
+          ],
+          "example_text": "Filling missing exam scores with the column median.",
+          "code_example": "import pandas as pd\ns = pd.Series([70.0, None, 80.0, None, 90.0])\nfilled = s.fillna(s.median())\nprint(filled.tolist())",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a Series with two missing None values.",
+            "Replaces each missing value with the series median (80.0).",
+            "Converts the imputed Series to a list and prints it."
+          ]
+        },
+        {
+          "name": "c. Linear Interpolation (interpolate)",
+          "summary": "Estimates missing numeric values smoothly along a linear trend between neighboring known points.",
+          "key_points": [
+            "Ideal for ordered time-series or sequential sensor readings",
+            "Default method='linear' connects surrounding points evenly"
+          ],
+          "example_text": "Interpolating missing temperature readings between 10.0, 30.0, and 50.0.",
+          "code_example": "import pandas as pd\ns = pd.Series([10.0, None, 30.0, None, 50.0])\ninterp = s.interpolate()\nprint(interp.tolist())",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a numeric Series with gaps at indices 1 and 3.",
+            "Fills the gaps linearly (20.0 and 40.0) using .interpolate().",
+            "Prints the interpolated list [10.0, 20.0, 30.0, 40.0, 50.0]."
+          ]
+        },
+        {
+          "name": "d. Dropping Missing Rows or Columns (dropna)",
+          "summary": "Removes rows or columns containing null values when imputation is inappropriate.",
+          "key_points": [
+            "df.dropna() drops any row with at least one null",
+            "subset=['Col'] restricts null checking to critical columns"
+          ],
+          "example_text": "Dropping incomplete records where exam score is missing.",
+          "code_example": "import pandas as pd\ndf = pd.DataFrame({'ID':, 'Score': [88.0, None, 95.0]})\nclean = df.dropna(subset=['Score'])\nprint(clean)",
+          "code_lines": [
+            "Imports Pandas.",
+            "Creates a DataFrame with a missing score for ID 2.",
+            "Drops rows where the 'Score' column is missing.",
+            "Prints the remaining complete rows."
+          ]
         }
       ],
       "sample_questions": [
@@ -2672,15 +2969,22 @@
       "title": "Lab-Week 13: Case Study: Ordinary Least Squares (OLS) Regression on Iris Dataset",
       "topics": [
         {
-          "name": "Case Study: Ordinary Least Squares (OLS) Regression on Iris Dataset",
-          "summary": "Fits an Ordinary Least Squares (OLS) regression model on Iris.",
+          "name": "Implementation of a Case-Study (OLS Regression on Iris Dataset)",
+          "summary": "Executes end-to-end statistical modeling using Statsmodels Ordinary Least Squares (OLS) on the Iris dataset.",
           "key_points": [
-            "Case Study: Ordinary Least Squares (OLS) Regression on Iris Dataset",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "Loads benchmark Iris dataset via scikit-learn",
+            "Fits OLS linear regression and inspects R-squared goodness-of-fit"
           ],
-          "code_example": "import statsmodels.formula.api as smf\nfrom sklearn.datasets import load_iris\nir = load_iris(as_frame=True).frame\nir.columns = [c.replace(\" (cm)\",\"\").replace(\" \",\"_\") for c in ir.columns]\nm = smf.ols(\"petal_length ~ sepal_length\", data=ir).fit()\nprint(round(m.rsquared, 3))",
-          "code_lines": []
+          "example_text": "Predicting petal_length from sepal_length using Statsmodels OLS.",
+          "code_example": "import statsmodels.formula.api as smf\nfrom sklearn.datasets import load_iris\niris = load_iris(as_frame=True).frame\niris.columns = [c.replace(' (cm)', '').replace(' ', '_') for c in iris.columns]\nmodel = smf.ols('petal_length ~ sepal_length', data=iris).fit()\nprint('R-Squared:', round(model.rsquared, 3))",
+          "code_lines": [
+            "Imports Statsmodels formula API for statistical regression.",
+            "Imports the built-in Iris dataset loader from scikit-learn.",
+            "Loads Iris features into a Pandas DataFrame.",
+            "Cleans column names by removing '(cm)' and spaces for formula syntax.",
+            "Fits an Ordinary Least Squares linear model predicting petal_length from sepal_length.",
+            "Prints the R-squared score (~0.76) measuring explained variance."
+          ]
         }
       ],
       "sample_questions": [
@@ -2794,15 +3098,20 @@
       "title": "Lab-Week 14: Skill Test-2 Correlation Matrix & Regplot",
       "topics": [
         {
-          "name": "Skill Test-2 Correlation Matrix & Regplot",
-          "summary": "Computes pairwise Pearson correlation matrix across Iris features.",
+          "name": "Skill Test-2: Correlation Matrix & Regression Analytics",
+          "summary": "Computes pairwise Pearson correlation coefficients across continuous features to guide regression modeling.",
           "key_points": [
-            "Skill Test-2 Correlation Matrix & Regplot",
-            "Verify shapes & dtypes",
-            "Execute step-by-step"
+            "df.corr() returns a symmetric [-1, +1] correlation matrix",
+            "Values near +1 or -1 indicate strong linear relationships"
           ],
-          "code_example": "from sklearn.datasets import load_iris\ndf = load_iris(as_frame=True).frame\nprint(df.iloc[:, :4].corr().round(2))",
-          "code_lines": []
+          "example_text": "Computing the 4x4 feature correlation matrix on the Iris dataset.",
+          "code_example": "from sklearn.datasets import load_iris\ndf = load_iris(as_frame=True).frame\ncorr_mat = df.iloc[:, :4].corr().round(2)\nprint(corr_mat)",
+          "code_lines": [
+            "Imports the Iris dataset loader.",
+            "Loads the Iris dataset as a Pandas DataFrame.",
+            "Selects the 4 numeric measurement columns and computes their pairwise Pearson correlations.",
+            "Prints the rounded 4x4 correlation matrix."
+          ]
         }
       ],
       "sample_questions": [
