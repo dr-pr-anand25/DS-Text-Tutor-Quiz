@@ -1,11 +1,11 @@
-# Data Science Using Python — Interactive Text Tutor & Quiz
+# Data Science Using Python â€” Interactive Text Tutor & Quiz
 
 **Author:** P. Rameswara Anand, Asst. Professor, Dept. of CSE, Anurag University
 
 **Live Student App URL:** https://streamlit.app
 
 ## Features
-- **1-to-1 Syllabus Coverage:** Covers all 5 Theory Units (`Unit I`–`Unit V`) and all 14 Lab Weeks (`Lab-Week 1`–`Lab-Week 14`).
+- **1-to-1 Syllabus Coverage:** Covers all 5 Theory Units (`Unit I`â€“`Unit V`) and all 14 Lab Weeks (`Lab-Week 1`â€“`Lab-Week 14`).
 - **Interactive Hover Code Explainer:** Hovering over any line in a Python program highlights that line and displays its plain-English explanation on the right.
 - **10-Question Randomized Quiz:** Every Unit and Lab Week generates 10 fresh randomized questions (MCQs, Fill-in-the-Blanks, Short Answers, and Python code questions) with instant on-screen grading.
 
